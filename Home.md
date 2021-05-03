@@ -18,7 +18,7 @@ While most people remain almost wilfully oblivious, it's not possible to unsee t
 
 * Clive Barker (extensive Gnostic horror corpus, eg *The Hellbound Heart*, *Weaveworld*, *The Great & Secret Show*, *Imajica*, *Jericho*)
 * Philip K Dick (concepts of "the Black Iron Prison" and "the empire never ended")
-* [Mass Effect: Andromeda](https://en.wikipedia.org/wiki/Mass_Effect:_Andromeda) (the concept of scanning mysterious cyclopean ruins to unravel ancient mysteries is particularly evocative for MtAw 2e.)
+* [Mass Effect: Andromeda](https://en.wikipedia.org/wiki/Mass_Effect:_Andromeda) (the mechanic of scanning cyclopean ruins to unravel ancient mysteries is particularly evocative for MtAw 2e.)
 * [The Nag Hammadi](http://www.gnosis.org/naghamm/nhl.html)
 * [Current 218](https://en.wikipedia.org/wiki/Temple_of_the_Black_Light)
 * Thomas Karlsson (*Qabalah, Qliphoth and Goetic Magic*, *Magical Course 1.0*)
