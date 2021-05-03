@@ -1,0 +1,103 @@
+Michael Nero
+============
+
+* Concept:  Strung Out Paramedic
+* Virtue:   Faith: Michael has faith that in preserving life, he gives meaning to his own.
+* Vice:     Painkiller Addiction
+
+Aspirations:
+- Give someone hope
+- Save someone's life
+
+Unspent XP: 2
+
+
+Attributes
+----------
+
+```
++--------------------+--------------------+--------------------+
+| Intelligence ●●●○○ | Strength     ●●○○○ | Presence     ●○○○○ |
+| Wits         ●●●○○ | Dexterity    ●●○○○ | Manipulation ●○○○○ |
+| Resolve      ●●○○○ | Stamina      ●●●○○ | Composure    ●●●●○ |
++--------------------+--------------------+--------------------+
+
+Health:        8 ●●●●●●●●○○
+Willpower:     6 ●●●●●●○○○○
+Integrity:     7 ●●●●●●●○○○ (+1)
+
+Size:          5 ●●●●●○○○○○
+Speed:         9 ●●●●●●●●●○
+Defense:       3 ●●●○○○○○○○
+Initiative:    6 ●●●●●●○○○○
+Perception:    7 ●●●●●●●○○○
+```
+
+
+Skills
+------
+
+```
+Academics              ●●○○○      Athletics  ●○○○○      Animal Ken        ○○○○○
+Computer               ○○○○○      Brawl      ○○○○○      Empathy (Calming) ●●○○○
+Crafts                 ○○○○○      + Drive    ●○○○○      Expression        ○○○○○
+Investigation          ●●○○○      Firearms   ○○○○○      Intimidation      ○○○○○
++ Medicine (First Aid) ●●●○○      Larceny    ●○○○○      Persuasion        ●○○○○
+Occult                 ●○○○○      Stealth    ○○○○○      Socialize         ●○○○○
+Politics               ○○○○○      Survival   ●○○○○      Streetwise        ●●○○○
+Science (Chemistry)    ●●●○○      Weaponry   ○○○○○      Subterfuge        ●○○○○
+
++ Professional Training Asset Skills
+```
+
+
+Merits
+------
+
+```
+Status (Paramedic)        ●○○○○
+Tolerance for Biology     ●○○○○
+Resources                 ●●○○○
+Good Time Management      ●○○○○
+Prof Training (Paramedic) ●●○○○
+Contacts (Doctors, Cops)  ●●○○○
+Library                   ●○○○○
+```
+
+
+Gear
+----
+
+```
+Equipment          Durability   Structure         Size       Cost
+First Aid Kit +1            1           3            2          2
+
+Weapon/Attack      Dmg    Short Medium   Long   Clip   Init    Str   Size
+Runed Dagger         0        0      0      0      0     -1      1      1
+```
+
+
+Notes
+-----
+
+### Quote
+
+“Apply pressure.”
+
+
+### Background
+
+Michael’s a hard worker. He always has been. When he was young, Michael spent his summers helping his grandfather renovate the family’s vacation house. It was his escape from the harsh city and its dangers. He was convinced that everyone in his family was going to get mugged or hit by a drunk driver or any number of other morbid nightmares he had about the city’s horrors. But it was different here. Calm, soothing. He rehung walls with his grandfather, installed new windows and even helped out with the roofing. It was nice to do things with his hands, to see the immediate difference from his work.
+
+One day, while he was on the roof, he saw his grandfather fall in the yard. He whispered to the boy that it felt like a demon was sitting on his chest. By the time the paramedics arrived, Michael’s grandfather was dead. They tried for twenty minutes to resuscitate him, but there was nothing they could do.
+
+Michael never went out to the vacation house again. The family sold it a few summers later, but Michael had already learned a lesson from it and moved on: death comes everywhere. He blamed himself for failing his grandfather. He should have been able to help him. He read up on heart attacks, and if he had only done this, or given him that, he could have saved him. His family thought he was being noble when he started school to be a paramedic.
+
+To Michael, death is meaningless violence, fear and indignity. Life has meaning, and must be preserved, if only to stave off the entropy of death. He started riding the night streets with his partner, and soon he discovered that he doesn’t actually have the resources to deal with the constant loss of patients.
+
+But the pills take the edge off that.
+
+
+### Description
+
+You look like you don’t get enough sleep because you seriously don’t get enough sleep. Between the wonky hours of driving an ambulance and the dreams, you have severe insomnia most of the time. You’re tempted to blow off the ghost thing as hallucinations, whether from the drugs or the sleep deprivation, you don’t know.

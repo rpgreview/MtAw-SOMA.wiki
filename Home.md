@@ -10,3 +10,12 @@ While most people remain almost wilfully oblivious, it's not possible to unsee t
 * What lives amidst the sunken ruins of cyclopean infrastructure, just offshore from mundanity?
 * What wonders and horrors wash up according to the whims of otherworldly tides and storms?
 * What other lands are out there, beyond the Osculum where the Ouranoi meet Bythos?
+
+
+Characters
+----
+
+* [[Mike Nero|Characters:-Mike_Nero]]
+* [[Nicky Sims|Characters:-Nicky_Sims]]
+* [[Rachel O'Hara|Characters:-Rachel_Ohara]]
+* [[Thomas Booth|Characters:-Thomas_Booth]]
