@@ -1,9 +1,9 @@
 Michael Nero
 ============
 
-* Concept:  Strung Out Paramedic
-* Virtue:   Faith: Michael has faith that in preserving life, he gives meaning to his own.
-* Vice:     Painkiller Addiction
+* Concept: Strung Out Paramedic
+* Virtue:  Faith: Michael has faith that in preserving life, he gives meaning to his own.
+* Vice:    Painkiller Addiction
 
 Aspirations:
 - Give someone hope
@@ -71,7 +71,9 @@ Gear
 ```
 Equipment          Durability   Structure         Size       Cost
 First Aid Kit +1            1           3            2          2
+```
 
+```
 Weapon/Attack      Dmg    Short Medium   Long   Clip   Init    Str   Size
 Runed Dagger         0        0      0      0      0     -1      1      1
 ```
