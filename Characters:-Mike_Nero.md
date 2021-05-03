@@ -9,7 +9,8 @@ Aspirations:
 - Give someone hope
 - Save someone's life
 
-Unspent XP: 2
+Unspent XP:
+* Normal XP: 2
 
 
 Attributes

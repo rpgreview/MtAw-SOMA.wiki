@@ -8,7 +8,8 @@ Thomas Booth
 Aspirations:
 - Seduce someone
 
-Unspent XP: 1
+Unspent XP:
+* Normal XP: 1
 
 
 Attributes

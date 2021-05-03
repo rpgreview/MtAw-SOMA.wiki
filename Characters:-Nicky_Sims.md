@@ -10,8 +10,9 @@ Aspirations:
 Obsessions:
 * The soviet space program: a metaphysical perspective
 
-* Unspent XP: 1
-* Unspent Arcane XP: 0
+Unspent XP:
+* Normal XP: 1
+* Arcane XP: 0
 
 
 Attributes

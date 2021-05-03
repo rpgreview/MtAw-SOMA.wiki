@@ -8,7 +8,8 @@ Rachel O'Hara
 Aspirations:
 - Bring down a powerful crime boss
 
-Unspent XP: 1
+Unspent XP:
+* Normal XP: 1
 
 
 Attributes
