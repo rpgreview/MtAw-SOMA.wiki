@@ -1,6 +1,7 @@
 Nishan "Nicky Sims" Sadoyan
 ===========================
 
+* Player:  Lev
 * Concept: Small Time Hood
 * Virtue:  Fortitude. Nicky has a somewhat stoic, “it is what it is” mentality about hardship.
 * Vice:    Wrath. Nishan tries to remain hopeful, to believe in another way, but his life has continually presented him with obstacles that needed to be knocked down.

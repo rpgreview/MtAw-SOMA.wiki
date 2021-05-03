@@ -1,6 +1,7 @@
 Thomas Booth
 ============
 
+* Player:  Michael
 * Concept: Rugged Librarian
 * Virtue:  Charity. Thomas can't resist helping those in need.
 * Vice:    Lust. Thomas has a definite weakness for the ladies.

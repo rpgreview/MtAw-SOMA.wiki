@@ -1,6 +1,7 @@
 Michael Nero
 ============
 
+* Player:  Jay
 * Concept: Strung Out Paramedic
 * Virtue:  Faith: Michael has faith that in preserving life, he gives meaning to his own.
 * Vice:    Painkiller Addiction
