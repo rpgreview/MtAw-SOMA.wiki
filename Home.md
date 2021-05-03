@@ -14,7 +14,7 @@ While most people remain almost wilfully oblivious, it's not possible to unsee t
 * What wonders and horrors wash up according to the whims of otherworldly tides and storms?
 * What other lands are out there, beyond the Osculum where the Ouranoi meet Bythos?
 
-Inspiration for themes and mood:
+### Inspiration for themes and mood
 
 * Clive Barker (extensive Gnostic horror corpus, eg *The Hellbound Heart*, *Weaveworld*, *The Great & Secret Show*, *Imajica*, *Jericho*)
 * Philip K Dick (concepts of "the Black Iron Prison" and "the empire never ended")
