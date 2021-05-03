@@ -16,11 +16,21 @@ While most people remain almost wilfully oblivious, it's not possible to unsee t
 
 Inspiration for themes and mood:
 
-* Clive Barker (*The Hellbound Heart*, *Weaveworld*, *The Great & Secret Show*, *Jericho*)
-* Philip K Dick (concepts of "The Black Iron Prison" and "the empire never ended")
-* Michel Foucault[1]
+* Clive Barker (extensive Gnostic horror corpus, eg *The Hellbound Heart*, *Weaveworld*, *The Great & Secret Show*, *Imajica*, *Jericho*)
+* Philip K Dick (concepts of "the Black Iron Prison" and "the empire never ended")
+* [Mass Effect: Andromeda](https://en.wikipedia.org/wiki/Mass_Effect:_Andromeda) (the concept of scanning mysterious cyclopean ruins to unravel ancient mysteries is particularly evocative for MtAw 2e.)
+* [The Nag Hammadi](http://www.gnosis.org/naghamm/nhl.html)
+* [Current 218](https://en.wikipedia.org/wiki/Temple_of_the_Black_Light)
+* Thomas Karlsson (*Qabalah, Qliphoth and Goetic Magic*, *Magical Course 1.0*)
+* Aleister Crowley (*Liber ABA*, *The Book of Lies*, *The Book of Thoth*)
+* Peter Carroll (*Liber Null*)
+* Stephen Mace (*Stealing the Fire from Heaven*)
+* Donald Michael Kraig (*Modern Magick*)
+* Max Stirner
+* Jean Baudrillard
+* Michel Foucault:
 
-[1] ![things-are-like-prisons-meme](things-are-like-prisons.png)
+![things-are-like-prisons-meme](things-are-like-prisons.png)
 
 Characters
 ----
