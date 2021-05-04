@@ -76,8 +76,10 @@ Successes can be spent in the following ways:
 By spending five successes at once, you gain access to more substantial Transmogrification effects:
 
 * Move one Attribute dot either vertically or horizontally (eg between any Mental Attribute and any other Mental Attribute, or between any Resistance Attribute and any other Resistance Attribute.)
-* Liquidate one Attribute dot to gain 3XP. No attribute can be taken below one dot in this way.
+* Liquidate one Attribute dot to gain 3XP.
 * Liquidate one Skill dot to gain 1XP.
+
+No attribute can be taken below one dot using these effects.
 
 Each Critical Fail imposes a negative persistent Condition on your character, such as Amnesia, Broken, or Madness.
 
