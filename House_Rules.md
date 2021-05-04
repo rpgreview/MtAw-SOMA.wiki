@@ -1,0 +1,153 @@
+House Rules
+====
+
+Experience: Communal yet Individual; Stable yet Flexible
+----
+
+### Experience belongs to the player
+
+If your character is removed from play due to death or madness, your new character will receive the same amount of experience as the old one.
+Any outstanding beats which haven't been converted to XP yet are still lost.
+
+### Reliable XP increases
+
+* All players will receive one XP per gaming session they attend.
+* Players with Awakened characters may choose to receive an Arcane XP instead.
+
+### Bonus XP increases
+
+In addition to the reliable per-session increase in XP:
+
+* Players will continue to receive additional Beats in the usual ways.
+* The ST may also award bonus Beats based on considerations such as showing leadership or cleverness, good roleplay or doing something funny, and overcoming story challenges.
+
+### Skill Down-Payments
+
+You can invest one experience point in a zero-dot skill to remove the penalty for lack of training.
+
+### Respeccing, aka Transmogrification (subject to change, depending on player feedback)
+
+By stepping outside of their comfort zone, a Mage can undertake initiatory rebirth, redefining who they are.
+This requires time and risk in an unfamiliar environment.
+The bigger the change, the more time is required; however, it is easier to produce change faster if you have more Gnosis.
+
+Transmogrification is available to all characters with at least Gnosis 1.
+You must go weaponless, toolless, moneyless, anonymous and friendless, without any form of identification or telecommunication, into a challenging and unfamiliar environment, for at least 24 hours.
+There is but one concession: you may wear a set of uninteresting casual clothes.
+
+Any attempt to ameliorate the risk (such as preparing gear, arranging to sleep on a friend's couch, meeting someone you know, or performing surveillance and memorisation of the new environment) prevents the Transmogrification attempt.
+Therefore, Transmogrification is usually either a solitary pilgrimage into uninhabited wilderness, or a journey to a city you have never visited before to sleep on its streets.
+
+Note that it is permitted (and expected) to take advantage of opportunities as they arise.
+You can speak to strangers and convince them to help you; you can squat in an abandoned building; you can get a job or rob a convenience store for cash and spend the cash on a new phone or identity (so long as you don't use them to contact anyone you know); you can build shelter and weapons, hunt for food, and build a fire.
+However, all such efforts may only be made using resources discovered during Transmogrification.
+
+Furthermore, Transmogrification is an Act of Hubris.
+When people change, it affects the people around them, often leading to hurt feelings and re-evaluated trust.
+And to even make the attempt in the first place shows that you were unable to accept yourself as you were.
+
+**Mechanics:**
+
+1. Every 24 hours, make two checks: Adversity and Metamorphosis (see below).
+2. At the conclusion of Transmogrification, check for an Act of Hubris against Understanding Wisdom.
+
+**Adversity:**
+
+The environment attacks you with a dice pool of 5, dealing Lethal damage.
+The attack cannot be resisted with Defense or Dodge.
+Your only protection is to make skill rolls such as Streetwise or Survival, according to the environment and source of danger.
+
+* Each success on your skill roll protects against one point of damage.
+* Each Critical Fail converts any environmental damage to Aggravated for that day.
+
+**Metamorphosis:**
+
+Roll Gnosis.
+Successes can be spent in the following ways:
+
+* Reset your most recent XP expenditure (cumulative with more successes over the full duration of the Transmogrification attempt).
+* Change one Virtue, Vice, Aspiration, or Obsession.
+* Add or resolve one Condition, subject to ST veto.
+
+Each Critical Fail imposes a negative persistent Condition on your character, such as Amnesia, Broken, or Madness.
+
+
+Survivors gonna survive
+----
+
+Take two characters who are close to death: one is fairly tough and the other is fairly frail.
+Who would you expect to most quickly return to full health?
+
+Well, according to the default rules, the tougher character takes longer to regain all those health points.
+
+We add a new stat: Recovery = Resolve + Stamina.
+The following mechanics apply:
+
+* All Medicare Care rolls now have a target number of 10 regardless of patient Size + Stamina.
+* Recovery adds dice to Medical Care rolls. (They can't be applied without someone, maybe yourself, doing medical care at the same time.)
+* Instead of automatically recovering one point every 15mins/2days/1wk, use those time periods for performing a reflexive Recovery roll where each success heals that many points.
+
+
+New Merits
+----
+
+### Serpentine (● to ●●●●●; Style)
+
+Prerequisites: Dexterity ●●, Wits ●●, Athletics ●●, Firearms ●
+
+The default rules don't permit serpentining to avoid gunfire.
+Presumably, untrained characters are too intimidated and/or just don't move in a way that effectively gets the bead off them.
+
+With this merit, you're trained in avoiding gunfire.
+
+* Rabbit (●): You can use half-Dodge against gunfire from one opponent. The only other action you can take this turn is to move at your normal Speed.
+* Mother Ducker (●●): You keep feinting and weaving around in combat, so gunmen find it hard to get a bead on you. You may use half your Defense against gunfire. Your own attack is at -2.
+* Snake Bite (●●●): While using Rabbit against an opponent, you can also return fire against that opponent with a -1 penalty.
+* Gun Kata (●●●●): Spend a point of Willpower. You can use your full Defense even against all sources of gunfire, with no penalty to your own attack. (Supersedes lower ranks.)
+* Bullet Time (●●●●●): Spend a point of Willpower. You can use full Dodge regardless of whether or not any given opponent is using a firearm. (Supersedes lower ranks.)
+
+
+Order Status
+----
+
+It seems to be the default that most Awakened will join an Order; yet, for newly Awakened characters, the induction process seem a little unclear.
+Where do Order Rote Skills come from, and why should the Order trust someone just because they spend some XP to buy a point of the Order Status merit?
+
+These house rules attempt to clarify the situation.
+
+### No experience necessary
+
+You may acquire Order Status dots without spending XP.
+We will refer to these as *Conditional* Order Status dots.
+You will need to prove your trustworthiness in other ways, and betraying the trust will demand either atonement or punishment (depending on severity).
+
+Each of the following grant a point of Conditional Order Status:
+
+* Give the Order one of your Soul Stones (which may be recovered by performing three services on behalf of the Order.)
+* Make an Oath to protect the Order's secrets, uphold the Order's tenets, and honour the Order's rulings.
+* Significantly further the Order's goals or resources (eg donate non-trivial research and artifacts to the Order).
+* Put yourself at risk to defend the Order against a substantial threat.
+* Demonstrate leadership within the Order, such as recruitment, offering succour to other members in need, resolving conflicts, formulating strategy (and having it prove effective), and acting as an exemplar of Order values and standards.
+* Demonstrate ability in *all* of the Order's Rote Skills (note that this does not automatically turn it into an acquired Order Rote Skill for your character.) The demonstrations need to be witnessed and approved of by existing members.
+
+Caveats:
+
+* As these burdens do not inherently cost experience (and indeed might even result in increased experience), the Sanctity of Merits does not apply.
+* Acts such as violating the Oath or stealing your Soul Stone back (for example) will cause loss of Order Status until the lapse is atoned for.
+* Particularly heinous violations of Order trust may result in punitive action, such as use of your Soul Stone to torment you.
+* Each level of Status with any other Order costs one Conditional Order Status dot. This works both ways on every Order pairwise, **squaring** all costs. Eg three Orders imposes a 9x cost, so can't really be accomplished with Conditional dots alone.
+
+Using these rules, it should be not too hard to immediately acquire up to three Order Status dots for newly Awakened: by gifting a Soul Stone, taking an Oath, and demonstrating ability under test conditions.
+Whereas, higher dots require more substantial experience and ability.
+
+### Order Rote Skill acquisition
+
+Provided you have at least one dot in Order Status, you can spend one Arcane XP per skill to be able to use it as an Order Rote Skill.
+I.e. acquiring all three Order Rote Skills requires 3 AXP.
+
+It isn't necessary to already know the skill.
+You will just be using it untrained when trying to cast associated Rotes.
+(Yes, this stacks with the Skill Down Payments house rule.)
+
+Also yes, this allows acquiring the Order Rote Skills from a different Order, provided you have the necessary Order Statuses.
+Furthermore, you hang onto these acquired Rote Skills even if you later need to leave the Order for any reason.
