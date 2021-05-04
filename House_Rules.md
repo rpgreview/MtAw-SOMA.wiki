@@ -83,6 +83,7 @@ By spending five successes at once, you gain access to more substantial Transmog
 * Liquidate one Skill dot to gain 1XP.
 
 No attribute can be taken below one dot using these effects.
+Any XP yielded this way do *not* become a permanent part of the player's pool: they are tied to the character.
 
 Each Critical Fail imposes a negative persistent Condition on your character, such as Amnesia, Broken, or Madness.
 
