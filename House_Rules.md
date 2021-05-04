@@ -46,6 +46,9 @@ Note that it is permitted (and expected) to take advantage of opportunities as t
 You can speak to strangers and convince them to help you; you can squat in an abandoned building; you can get a job or rob a convenience store for cash and spend the cash on a new phone or identity (so long as you don't use them to contact anyone you know); you can build shelter and weapons, hunt for food, and build a fire.
 However, all such efforts may only be made using resources discovered during Transmogrification.
 
+Likewise, Magic is permitted, but it cannot be pre-prepared, and you can't carry your magical tools into Transmogrification.
+Any beneficial magical effects on the character must be cancelled or suppressed prior to embarking.
+
 Furthermore, Transmogrification is an Act of Hubris.
 When people change, it affects the people around them, often leading to hurt feelings and re-evaluated trust.
 And to even make the attempt in the first place shows that you were unable to accept yourself as you were.
