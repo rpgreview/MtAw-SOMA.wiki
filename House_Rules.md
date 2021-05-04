@@ -68,7 +68,12 @@ Successes can be spent in the following ways:
 * Reset your most recent XP expenditure (cumulative with more successes over the full duration of the Transmogrification attempt).
 * Change one Virtue, Vice, Aspiration, or Obsession.
 * Add or resolve one Condition, subject to ST veto.
-* (By spending 5 successes) Move one Attribute dot either vertically or horizontally (eg between any Mental Attribute and any other Mental Attribute, or between any Resistance Attribute and any other Resistance Attribute.)
+
+By spending five successes at once, you gain access to more substantial Transmogrification effects:
+
+* Move one Attribute dot either vertically or horizontally (eg between any Mental Attribute and any other Mental Attribute, or between any Resistance Attribute and any other Resistance Attribute.)
+* Liquidate one Attribute dot to gain 3XP. No attribute can be taken below one dot in this way.
+* Liquidate one Skill dot to gain 1XP.
 
 Each Critical Fail imposes a negative persistent Condition on your character, such as Amnesia, Broken, or Madness.
 
