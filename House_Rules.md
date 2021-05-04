@@ -29,7 +29,7 @@ This counts towards the first dot of the skill: if you later spend one more XP, 
 This stacks with other aspects of skill acquisition.
 Eg, you can pick up a specialization for an unlocked zero-dot skill.
 
-### Respeccing, aka Transmogrification (subject to change, depending on player feedback)
+### Transmogrification
 
 By stepping outside of their comfort zone, a Mage can undertake initiatory rebirth, redefining who they are.
 This requires time and risk in an unfamiliar environment.
