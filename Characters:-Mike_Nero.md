@@ -33,6 +33,7 @@ Speed:         9 ●●●●●●●●●○
 Defense:       3 ●●●○○○○○○○
 Initiative:    6 ●●●●●●○○○○
 Perception:    7 ●●●●●●●○○○
+Recovery:      5 ●●●●●○○○○○
 ```
 
 

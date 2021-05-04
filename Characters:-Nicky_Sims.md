@@ -36,6 +36,7 @@ Speed:        10 ●●●●●●●●●●
 Defense:       4 ●●●●○○○○○○
 Initiative:    4 ●●●●○○○○○○
 Perception:    5 ●●●●●○○○○○
+Recovery:      6 ●●●●●●○○○○
 ```
 
 
