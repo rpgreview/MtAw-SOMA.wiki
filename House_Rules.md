@@ -173,8 +173,12 @@ Path Symmetry
 ----
 
 Each Path has two Ruling Arcana and one Inferior Arcanum.
-Thus, each Path can be considered to have its downfall in one of the other Paths.
-Eg, the Downfall of Moros is Thyrsus.
+Yet, this Inferior Arcanum is always a *Ruling* Arcanum for one other Path.
+This induces a kind of oppositional yet complementary relationship between Paths: each Path has a weakness ruled over by another Path.
+
+Eg, in the default rules, the Inferior Arcanum of Moros is always Spirit, and Spirit is a Ruling Arcanum of Thyrsus.
+This suggests the terminology that Thyrsus is the *Downfall* of Moros.
+Likewise, Moros is the Downfall of Obrimos, and Obrimos is the Downfall of Acanthus.
 
 If you look at a diagram of these relationships, you see something unusual:
 
@@ -185,6 +189,8 @@ If you look at a diagram of these relationships, you see something unusual:
 * There is almost a cycle: Acanthus -> Obrimos -> Thyrsus -> Mastigos, but then Mastigos breaks the pattern.
 
 To restore symmetry and furnish players with more flexibility, we adopt the rule that all Mages choose from *either* Arcanum associated with their Downfall path, and the Downfall of Mastigos is Acanthus.
+It makes sense: Mastigos balance liberation and discipline, while Acanthus throw out snares of Time and Fate with a fickle and unpredictable hand.
+
 Thus the choices of Inferior Arcanum per Path are like so:
 
 * Obrimos: Matter or Death.
@@ -192,8 +198,6 @@ Thus the choices of Inferior Arcanum per Path are like so:
 * Moros: Life or Spirit.
 * Acanthus: Forces or Prime.
 * Thyrsus: Space or Mind.
-
-The explation is that Mastigos seek liberty and Acanthus impose constraints; Time and Fate are chains that Mastigos cannot abide.
 
 Possible additional house rule (TBD):
 
