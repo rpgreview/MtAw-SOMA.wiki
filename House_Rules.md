@@ -24,6 +24,10 @@ In addition to the reliable per-session increase in XP:
 ### Skill Down-Payments
 
 You can invest one experience point in a zero-dot skill to remove the penalty for lack of training.
+This counts towards the first dot of the skill: if you later spend one more XP, you get the full first dot.
+
+This stacks with other aspects of skill acquisition.
+Eg, you can pick up a specialization for an unlocked zero-dot skill.
 
 ### Respeccing, aka Transmogrification (subject to change, depending on player feedback)
 
