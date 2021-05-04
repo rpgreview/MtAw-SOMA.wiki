@@ -167,3 +167,34 @@ You will just be using it untrained when trying to cast associated Rotes.
 
 Also yes, this allows acquiring the Order Rote Skills from a different Order, provided you have the necessary Order Statuses.
 Furthermore, you hang onto these acquired Rote Skills even if you later need to leave the Order for any reason.
+
+
+Path Symmetry
+----
+
+Each Path has two Ruling Arcana and one Inferior Arcanum.
+Thus, each Path can be considered to have its downfall in one of the other Paths.
+Eg, the Downfall of Moros is Thyrsus.
+
+If you look at a diagram of these relationships, you see something unusual:
+
+![Path Oppositions](path-oppositions.png)
+
+* Acanthus is the Downfall of no other Path.
+* Moros is the Downfall of two different Paths.
+* There is almost a cycle: Acanthus -> Obrimos -> Thyrsus -> Mastigos, but then Mastigos breaks the pattern.
+
+To restore symmetry and furnish players with more flexibility, we adopt the rule that all Mages choose from *either* Arcanum associated with their Downfall path, and the Downfall of Mastigos is Acanthus.
+Thus the choices of Inferior Arcanum per Path are like so:
+
+* Obrimos: Matter or Death.
+* Mastigos: Time or Fate.
+* Moros: Life or Spirit.
+* Acanthus: Forces or Prime.
+* Thyrsus: Space or Mind.
+
+The explation is that Mastigos seek liberty and Acanthus impose constraints; Time and Fate are chains that Mastigos cannot abide.
+
+Possible additional house rule (TBD):
+
+* If you take a *second* Inferior Arcanum when signing the Watchtower of your Path, you immediately acquire a free dot in one of your Ruling Arcana.
