@@ -5,12 +5,18 @@ Rachel O'Hara
 * Concept: Old-fashioned Cop
 * Virtue:  Justice. Rachel feels fulfilled when things go right and justice is served.
 * Vice:    Alcoholic
+* Path:
+* Order:
 
 Aspirations:
 - Bring down a powerful crime boss
 
+Obsessions:
+* Collapse of the USSR
+
 Unspent XP:
 * Normal XP: 1
+* Arcane XP: 0
 
 
 Attributes
@@ -23,9 +29,10 @@ Attributes
 | Resolve      ●●○○○ | Stamina      ●●○○○ | Composure    ●●●○○ |
 +--------------------+--------------------+--------------------+
 
+Gnosis:        1 ●○○○○○○○○○
 Health:        7 ●●●●●●●○○○
 Willpower:     5 ●●●●●○○○○○
-Integrity:     6 ●●●●●●○○○○ (+1)
+Wisdom:        6 ●●●●●●○○○○ (Understanding)
 
 Size:          5 ●●●●●○○○○○
 Speed:         9 ●●●●●●●●●○
@@ -62,6 +69,38 @@ Status (Police)           ●●○○○
 Police Tactics            ●●●○○
 Contacts (Lawyers, Gangs) ●●○○○
 Serpentine                ●○○○○
+```
+
+
+Arcana
+------
+
+```
+Death   ○○○○○
+Fate    ○○○○○
+Forces  ○○○○○
+Life    ○○○○○
+Matter  ○○○○○
+Mind    ○○○○○
+Prime   ○○○○○
+Space   ○○○○○
+Spirit  ○○○○○
+Time    ○○○○○
+```
+
+
+Rotes
+-----
+
+```
+Arcanum Level Spell            Creator          Rote Skill
+```
+
+
+Praxes
+------
+
+```
 ```
 
 
