@@ -75,12 +75,16 @@ Successes can be spent in the following ways:
 * Reset your most recent XP expenditure (cumulative with more successes over the full duration of the Transmogrification attempt).
 * Change one Virtue, Vice, Aspiration, or Obsession.
 * Add or resolve one Condition, subject to ST veto.
+* Liquidate one Merit for its XP, no matter how long ago you bought it. (Can't be used on Merits which weren't bought with XP.)
+
+By spending two successes at once, you can swap one Rote for another, or swap one Praxis for another.
 
 By spending five successes at once, you gain access to more substantial Transmogrification effects:
 
 * Move one Attribute dot either vertically or horizontally (eg between any Mental Attribute and any other Mental Attribute, or between any Resistance Attribute and any other Resistance Attribute.)
-* Liquidate one Attribute dot to gain 3XP.
-* Liquidate one Skill dot to gain 1XP.
+* Liquidate one Attribute dot which was not purchased with XP, to gain 3XP.
+* Liquidate one Skill dot which was not purchased with XP, to gain 1XP.
+* Purchase a Merit which can only be purchased at character creation, such as Giant or Small Framed. (Still requires spending XP, you just unlock the potential.)
 
 No attribute can be taken below one dot using these effects.
 Any XP yielded this way do *not* become a permanent part of the player's pool: they are tied to the character.
