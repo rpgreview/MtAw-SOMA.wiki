@@ -5,8 +5,6 @@ Rachel O'Hara
 * Concept: Old-fashioned Cop
 * Virtue:  Justice. Rachel feels fulfilled when things go right and justice is served.
 * Vice:    Alcoholic
-* Path:
-* Order:
 
 Aspirations:
 - Bring down a powerful crime boss
