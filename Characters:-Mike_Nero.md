@@ -11,7 +11,7 @@ Aspirations:
 - Save someone's life
 
 Unspent XP:
-* Normal XP: 1
+* Normal XP: 0
 
 
 Attributes
@@ -42,7 +42,7 @@ Skills
 
 ```
 Academics              ●●○○○      Athletics ●○○○○      Animal Ken        ○○○○○
-Computer               ○○○○○      ? Brawl   ○○○○○      Empathy (Calming) ●●○○○
+Computer               ○○○○○      Brawl     ●○○○○      Empathy (Calming) ●●○○○
 Crafts                 ○○○○○      + Drive   ●○○○○      Expression        ○○○○○
 Investigation          ●●○○○      Firearms  ○○○○○      Intimidation      ○○○○○
 + Medicine (First Aid) ●●●○○      Larceny   ●○○○○      Persuasion        ●○○○○
@@ -50,7 +50,6 @@ Occult                 ●○○○○      Stealth   ○○○○○      Socia
 Politics               ○○○○○      Survival  ●○○○○      Streetwise        ●●○○○
 Science (Chemistry)    ●●●○○      Weaponry  ○○○○○      Subterfuge        ●○○○○
 
-? Skill unlocked: no penalty for zero dots
 + Professional Training Asset Skills
 ```
 
