@@ -26,6 +26,8 @@ In addition to the reliable per-session increase in XP:
 You can use Arcane XP to buy Arcane Merits (p100 MtAw 2e).
 However, liquidating such dots with Sanctity of Merits only returns Arcane XP.
 
+Furthermore, Rotes may be purchased with any combination of Arcane XP and Mundane XP.
+
 ### Skill Down-Payments
 
 You can invest one experience point in a zero-dot skill to remove the penalty for lack of training.
