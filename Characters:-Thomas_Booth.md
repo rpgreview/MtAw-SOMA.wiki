@@ -100,4 +100,9 @@ Thomas moved into Hill Manor Apartments just over a year ago. He likes the place
 
 ### Description
 
+Thomas is a wiry man of average height, with brown hair. He plays to his strengths, dressing well, with a kind of geek chic that makes him attractive instead of nerdy. He carries himself with a grace and athleticism that surprises people who expect the awkward and clumsy stereotypical librarian.
+
+
+### Roleplaying Hints
+
 You’re smart, but not in a pedantic way. You use your observational skills and knowledge to surprise and impress people, particularly girls, not to make them feel stupid. On the other hand, you’re nearly as comfortable on the field as in the library, so you’re not afraid to get your hands dirty.

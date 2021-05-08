@@ -91,7 +91,10 @@ Rotes
 -----
 
 ```
-Arcanum Level Spell            Creator          Rote Skill
++---------+-------+---------+------------+
+| Arcanum | Spell | Creator | Rote Skill |
++---------+-------+---------+------------+
++---------+-------+---------+------------+
 ```
 
 
@@ -137,5 +140,10 @@ Rachel moved into Hill Manor apartments with a guy, but they broke up. She liked
 
 
 ### Description
+
+Rachel has shoulder-length brown hair that she usually keeps pulled back into a ponytail, and a scattering of freckles across her strong face. Physically, she’s pretty, but the tension in her—the intensity—makes her beautiful.
+
+
+### Roleplaying Hints
 
 You’re constantly trying to prove yourself. You grew up on the crossroads between two worlds, and you were never quite good enough for either. So you have to be better than both. Given the situation here, your first priority is to gather survivors and protect them while leading your people out of this.

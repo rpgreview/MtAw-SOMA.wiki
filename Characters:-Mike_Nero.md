@@ -41,14 +41,14 @@ Skills
 ------
 
 ```
-Academics              ●●○○○      Athletics  ●○○○○      Animal Ken        ○○○○○
-Computer               ○○○○○      ? Brawl    ○○○○○      Empathy (Calming) ●●○○○
-Crafts                 ○○○○○      + Drive    ●○○○○      Expression        ○○○○○
-Investigation          ●●○○○      Firearms   ○○○○○      Intimidation      ○○○○○
-+ Medicine (First Aid) ●●●○○      Larceny    ●○○○○      Persuasion        ●○○○○
-Occult                 ●○○○○      Stealth    ○○○○○      Socialize         ●○○○○
-Politics               ○○○○○      Survival   ●○○○○      Streetwise        ●●○○○
-Science (Chemistry)    ●●●○○      Weaponry   ○○○○○      Subterfuge        ●○○○○
+Academics              ●●○○○      Athletics ●○○○○      Animal Ken        ○○○○○
+Computer               ○○○○○      ? Brawl   ○○○○○      Empathy (Calming) ●●○○○
+Crafts                 ○○○○○      + Drive   ●○○○○      Expression        ○○○○○
+Investigation          ●●○○○      Firearms  ○○○○○      Intimidation      ○○○○○
++ Medicine (First Aid) ●●●○○      Larceny   ●○○○○      Persuasion        ●○○○○
+Occult                 ●○○○○      Stealth   ○○○○○      Socialize         ●○○○○
+Politics               ○○○○○      Survival  ●○○○○      Streetwise        ●●○○○
+Science (Chemistry)    ●●●○○      Weaponry  ○○○○○      Subterfuge        ●○○○○
 
 ? Skill unlocked: no penalty for zero dots
 + Professional Training Asset Skills
@@ -105,5 +105,10 @@ But the pills take the edge off that.
 
 
 ### Description
+
+Michael has a gaunt look to him, like he doesn’t get nearly enough sleep. His uncombed hair is wild and thick. Three days of stubble is scattered across his cheeks and chin, and the worst part is, it works for him. He’s more attractive when everything’s just slightly askew than he is when he cleans up. Which is basically how he likes it.
+
+
+### Roleplaying Hints
 
 You look like you don’t get enough sleep because you seriously don’t get enough sleep. Between the wonky hours of driving an ambulance and the dreams, you have severe insomnia most of the time. You’re tempted to blow off the ghost thing as hallucinations, whether from the drugs or the sleep deprivation, you don’t know.

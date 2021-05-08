@@ -44,14 +44,14 @@ Skills
 ------
 
 ```
-Academics              ○○○○○      Athletics (Escape)    ●●○○○      Animal Ken      ○○○○○
-Computer               ●○○○○      Brawl                 ●●○○○      Empathy         ○○○○○
-Crafts                 ●○○○○      Drive                 ○○○○○      Expression      ○○○○○
-Investigation (Casing) ●●○○○      Firearms              ●○○○○      Intimidation    ●●○○○
-Medicine               ○○○○○      Larceny (Lockpicking) ●●●○○      Persuasion      ●○○○○
-Occult                 ○○○○○      Stealth               ●○○○○      Socialize       ○○○○○
-Politics               ○○○○○      Survival              ●○○○○      Streetwise      ●●○○○
-Science                ○○○○○      Weaponry              ●○○○○      Subterfuge      ●●○○○
+Academics              ○○○○○      Athletics (Escape)    ●●○○○      Animal Ken   ○○○○○
+Computer               ●○○○○      Brawl                 ●●○○○      Empathy      ○○○○○
+Crafts                 ●○○○○      Drive                 ○○○○○      Expression   ○○○○○
+Investigation (Casing) ●●○○○      Firearms              ●○○○○      Intimidation ●●○○○
+Medicine               ○○○○○      Larceny (Lockpicking) ●●●○○      Persuasion   ●○○○○
+Occult                 ○○○○○      Stealth               ●○○○○      Socialize    ○○○○○
+Politics               ○○○○○      Survival              ●○○○○      Streetwise   ●●○○○
+Science                ○○○○○      Weaponry              ●○○○○      Subterfuge   ●●○○○
 ```
 
 
@@ -90,7 +90,10 @@ Rotes
 -----
 
 ```
-Arcanum Level Spell            Creator          Rote Skill
++---------+-------+---------+------------+
+| Arcanum | Spell | Creator | Rote Skill |
++---------+-------+---------+------------+
++---------+-------+---------+------------+
 ```
 
 
@@ -146,5 +149,10 @@ As the pay got better, Nicky moved into Hill Manor Apartments. He pays his rent 
 
 
 ### Description
+
+Nicky is a thickly built, hirsute man who stands a few inches under six feet tall. He has a perpetual five o’clock shadow even just after shaving. He looks older than he is—the life of a vagabond stray took its toll before he found his way to Hill Manor Apartments.
+
+
+### Roleplaying Hints
 
 You do your best to fit in. Nicky doesn’t want to be remembered as “that foreign guy.” Despite your Armenian accent, you try hard to be seen as American. Part of this is an attempt to forget your past and make a new life here in the United States, but another part of it is camouflage. You know Rachel is a cop, and the last thing you want is for her to find out about your extra-curricular activities. You don’t actually want to be a criminal, but you will always do what’s necessary to survive, and crime is where your skills lie.
