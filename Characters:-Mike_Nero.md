@@ -11,7 +11,7 @@ Aspirations:
 - Save someone's life
 
 Unspent XP:
-* Normal XP: 0
+* Normal XP: 1
 
 
 Attributes
@@ -21,18 +21,18 @@ Attributes
 +--------------------+--------------------+--------------------+
 | Intelligence ●●●○○ | Strength     ●●○○○ | Presence     ●○○○○ |
 | Wits         ●●●○○ | Dexterity    ●●○○○ | Manipulation ●○○○○ |
-| Resolve      ●●○○○ | Stamina      ●●●○○ | Composure    ●●●●○ |
+| Resolve      ●●○○○ | Stamina      ●●●○○ | Composure    ●●●●● |
 +--------------------+--------------------+--------------------+
 
 Health:        8 ●●●●●●●●○○
-Willpower:     6 ●●●●●●○○○○
+Willpower:     7 ●●●●●●●○○○
 Integrity:     7 ●●●●●●●○○○ (+1)
 
 Size:          5 ●●●●●○○○○○
 Speed:         9 ●●●●●●●●●○
 Defense:       3 ●●●○○○○○○○
-Initiative:    6 ●●●●●●○○○○
-Perception:    7 ●●●●●●●○○○
+Initiative:    7 ●●●●●●●○○○
+Perception:    8 ●●●●●●●●○○
 Recovery:      5 ●●●●●○○○○○
 ```
 
