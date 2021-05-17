@@ -7,13 +7,15 @@ Nishan "Nicky Sims" Sadoyan
 * Vice:    Wrath. Nishan tries to remain hopeful, to believe in another way, but his life has continually presented him with obstacles that needed to be knocked down.
 
 Aspirations:
+- Rescue someone
+- Put a bad guy in hospital
 
 Obsessions:
 * The soviet space program: a metaphysical perspective
 
 Unspent XP:
-* Normal XP: 1
-* Arcane XP: 0
+* Normal XP: 2
+* Arcane XP: 2
 
 
 Attributes
@@ -103,7 +105,7 @@ Gear
 
 ```
 Equipment          Durability   Structure         Size       Cost
-(None)
+1yr membership, MoRI          1           1            1          2
 ```
 
 ```

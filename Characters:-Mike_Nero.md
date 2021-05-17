@@ -9,9 +9,10 @@ Michael Nero
 Aspirations:
 - Give someone hope
 - Save someone's life
+- Find more of the numenous
 
 Unspent XP:
-* Normal XP: 1
+* Normal XP: 3
 
 
 Attributes
@@ -74,6 +75,7 @@ Gear
 ```
 Equipment          Durability   Structure         Size       Cost
 First Aid Kit +1            1           3            2          2
+Crime Scene Kit             2           2            3          2
 ```
 
 ```

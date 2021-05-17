@@ -7,10 +7,11 @@ Thomas Booth
 * Vice:    Lust. Thomas has a definite weakness for the ladies.
 
 Aspirations:
-- Seduce someone
+- Acquire an impressive item to hang in apartment.
+- Find a mentor or book about local history and folklore.
 
 Unspent XP:
-* Normal XP: 1
+* Normal XP: 4
 
 
 Attributes
