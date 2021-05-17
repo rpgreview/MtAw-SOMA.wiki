@@ -92,7 +92,7 @@ You must choose an Arcanum from your Downfall Path at which you will always be I
 Which one shall you choose?
 
 * **Acanthus:** The Fae Path of the Witches of Time and Fate. They weave oaths and chance into the long-ago and the yet-to-come. Capricious yet fascinated by rules and consistency, their Downfall is the high-minded authority of the Obrimos.
-* **Mastigos:** The Devilish Path of the Warlocks of Space and Mind. Proximity provokes obsession; the blackness of infinite space is coterminous with unconscious depths. Disciplined and libertine, their Downfall is the fickle causality of Acanthus.
+* **Mastigos:** The Devilish Path of the Warlocks of Space and Mind. Proximity and obsession beget one another, while the blackness of infinite space is coterminous with unconscious depths. Disciplined and libertine, their Downfall is the fickle causality of Acanthus.
 * **Moros:** The Dread Path of the Alchemists of Matter and Death. All things are but swirls in the cauldron of existence, an ever-changing concoction of remnants and residues. Crafty and sombre, their Downfall is the inspired vitality of the Thyrsus.
 * **Obrimos:** The Ecclesiastical Path of the Clergy of Forces and Prime. Bolts from the blue, purifying flames, and divine relics are all Providenced by celestial Authority. Optimistic and righteous, their Downfall is the grim reality of the Moros.
 * **Thyrsus:** The Wild Path of the Shamans of Life and Spirit. Reproduction, speciation, competition and symbiosis are just aspects of nature's spiritual unfolding. Primordial and visceral, their Downfall is the alien mentality of the Mastigos.
