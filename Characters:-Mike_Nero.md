@@ -9,7 +9,7 @@ Michael Nero
 Aspirations:
 - Give someone hope
 - Save someone's life
-- Find more of the numenous
+- Find more of the numinous
 
 Unspent XP:
 * Normal XP: 3
