@@ -8,6 +8,7 @@ Rachel O'Hara
 
 Aspirations:
 - Bring down a powerful crime boss
+- Go for a week without drinking
 
 Obsessions:
 * Collapse of the USSR
