@@ -12,7 +12,7 @@ Aspirations:
 - Find more of the numinous
 
 Unspent XP:
-* Normal XP: 3
+* Normal XP: 0
 
 
 Attributes
@@ -61,7 +61,7 @@ Merits
 ```
 Status (Paramedic)        ●○○○○
 Tolerance for Biology     ●○○○○
-Resources                 ●●○○○
+Resources                 ●●●●●
 Good Time Management      ●○○○○
 Prof Training (Paramedic) ●●○○○
 Contacts (Doctors, Cops)  ●●○○○
