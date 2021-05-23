@@ -15,7 +15,7 @@ Obsessions:
 
 Unspent XP:
 * Normal XP: 4
-* Arcane XP: 0
+* Arcane XP: 1
 
 
 Attributes

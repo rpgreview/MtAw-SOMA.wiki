@@ -8,10 +8,14 @@ Thomas Booth
 
 Aspirations:
 - Acquire an impressive item to hang in apartment.
-- Find a mentor or book about local history and folklore.
+- Meet someone with connection to Salem witch trials, preferably someone who was actually there ;)
+
+Obsessions:
+* Esoteric subtexts in the writings of Nathaniel Hawthorne
 
 Unspent XP:
 * Normal XP: 4
+* Arcane XP: 2
 
 
 Attributes
@@ -24,9 +28,10 @@ Attributes
 | Resolve      ●●○○○ | Stamina      ●●○○○ | Composure    ●●●○○ |
 +--------------------+--------------------+--------------------+
 
+Gnosis:        1 ●○○○○○○○○○
 Health:        7 ●●●●●●●○○○
 Willpower:     5 ●●●●●○○○○○
-Integrity:     7 ●●●●●●●○○○ (+1)
+Wisdom:        7 ●●●●●●●○○○ (Understanding)
 
 Size:          5 ●●●●●○○○○○
 Speed:        10 ●●●●●●●●●●
@@ -64,6 +69,35 @@ Contacts (Academics, Sports Journalists) ●●○○○
 Library                                  ●○○○○
 Trained Observer                         ●○○○○
 ```
+
+
+Arcana
+------
+
+```
+Death   ○○○○○
+Fate    ○○○○○
+Forces  ○○○○○
+Life    ○○○○○
+Matter  ○○○○○
+Mind    ○○○○○
+Prime   ○○○○○
+Space   ○○○○○
+Spirit  ○○○○○
+Time    ○○○○○
+```
+
+
+Rotes
+-----
+
+None
+
+
+Praxes
+------
+
+None
 
 
 Gear

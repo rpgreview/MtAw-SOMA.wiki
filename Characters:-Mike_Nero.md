@@ -7,12 +7,13 @@ Michael Nero
 * Vice:    Painkiller Addiction
 
 Aspirations:
-- Give someone hope
-- Save someone's life
-- Find more of the numinous
+
+Obsessions:
+* Askuanebi
 
 Unspent XP:
-* Normal XP: 0
+* Normal XP: 1
+* Arcane XP: 1
 
 
 Attributes
@@ -25,9 +26,10 @@ Attributes
 | Resolve      ●●○○○ | Stamina      ●●●○○ | Composure    ●●●●● |
 +--------------------+--------------------+--------------------+
 
+Gnosis:        1 ●○○○○○○○○○
 Health:        8 ●●●●●●●●○○
 Willpower:     7 ●●●●●●●○○○
-Integrity:     7 ●●●●●●●○○○ (+1)
+Wisdom:        7 ●●●●●●●○○○ (Understanding)
 
 Size:          5 ●●●●●○○○○○
 Speed:         9 ●●●●●●●●●○
@@ -67,6 +69,35 @@ Prof Training (Paramedic) ●●○○○
 Contacts (Doctors, Cops)  ●●○○○
 Library                   ●○○○○
 ```
+
+
+Arcana
+------
+
+```
+Death   ○○○○○
+Fate    ○○○○○
+Forces  ○○○○○
+Life    ○○○○○
+Matter  ○○○○○
+Mind    ○○○○○
+Prime   ○○○○○
+Space   ○○○○○
+Spirit  ○○○○○
+Time    ○○○○○
+```
+
+
+Rotes
+-----
+
+None
+
+
+Praxes
+------
+
+None
 
 
 Gear

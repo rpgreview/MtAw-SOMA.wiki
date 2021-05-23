@@ -10,13 +10,14 @@ Nishan "Nicky Sims" Sadoyan
 Aspirations:
 - Rescue someone
 - Put a bad guy in hospital
+- Find out what's up with Anton's guns
 
 Obsessions:
 * The soviet space program: a metaphysical perspective
 
 Unspent XP:
 * Normal XP: 2
-* Arcane XP: 2
+* Arcane XP: 3
 
 
 Attributes
