@@ -5,6 +5,7 @@ Thomas Booth
 * Concept: Rugged Librarian
 * Virtue:  Charity. Thomas can't resist helping those in need.
 * Vice:    Lust. Thomas has a definite weakness for the ladies.
+* Path:    Acanthus
 
 Aspirations:
 - Acquire an impressive item to hang in apartment.
@@ -76,7 +77,7 @@ Arcana
 
 ```
 Death   ○○○○○
-Fate    ○○○○○
+Fate    ○○○○○ (Ruling)
 Forces  ○○○○○
 Life    ○○○○○
 Matter  ○○○○○
@@ -84,7 +85,7 @@ Mind    ○○○○○
 Prime   ○○○○○
 Space   ○○○○○
 Spirit  ○○○○○
-Time    ○○○○○
+Time    ○○○○○ (Ruling)
 ```
 
 
