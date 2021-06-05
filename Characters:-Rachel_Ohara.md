@@ -5,6 +5,7 @@ Rachel O'Hara
 * Concept: Old-fashioned Cop
 * Virtue:  Justice. Rachel feels fulfilled when things go right and justice is served.
 * Vice:    Alcoholic
+* Path:    Obrimos
 
 Aspirations:
 - Bring down a powerful crime boss
@@ -77,11 +78,11 @@ Arcana
 ```
 Death   ○○○○○
 Fate    ○○○○○
-Forces  ○○○○○
+Forces  ○○○○○ (Ruling)
 Life    ○○○○○
 Matter  ○○○○○
 Mind    ○○○○○
-Prime   ○○○○○
+Prime   ○○○○○ (Ruling)
 Space   ○○○○○
 Spirit  ○○○○○
 Time    ○○○○○
