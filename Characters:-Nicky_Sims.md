@@ -8,7 +8,6 @@ Nishan "Nicky Sims" Sadoyan
 * Path:    Mastigos
 
 Aspirations:
-- Rescue someone
 - Put a bad guy in hospital
 - Find out what's up with Anton's guns
 
@@ -17,7 +16,7 @@ Obsessions:
 
 Unspent XP:
 * Normal XP: 2
-* Arcane XP: 3
+* Arcane XP: 4
 
 
 Attributes
@@ -78,13 +77,13 @@ Arcana
 
 ```
 Death   ○○○○○
-Fate    ○○○○○
+Fate    ○○○○○ (Inferior)
 Forces  ○○○○○
 Life    ○○○○○
 Matter  ○○○○○
 Mind    ○○○○○ (Ruling)
 Prime   ○○○○○
-Space   ○○○○○ (Ruling)
+Space   ●○○○○ (Ruling)
 Spirit  ○○○○○
 Time    ○○○○○
 ```

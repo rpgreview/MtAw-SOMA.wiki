@@ -9,14 +9,15 @@ Thomas Booth
 
 Aspirations:
 - Acquire an impressive item to hang in apartment.
+- Get Natasha accepted by my posh New England parents.
 - Meet someone with connection to Salem witch trials, preferably someone who was actually there ;)
 
 Obsessions:
 * Esoteric subtexts in the writings of Nathaniel Hawthorne
 
 Unspent XP:
-* Normal XP: 4
-* Arcane XP: 2
+* Normal XP: 3
+* Arcane XP: 3
 
 
 Attributes
@@ -69,6 +70,7 @@ Prof Training (Librarian)                ●●○○○
 Contacts (Academics, Sports Journalists) ●●○○○
 Library                                  ●○○○○
 Trained Observer                         ●○○○○
+Fame                                     ●○○○○
 ```
 
 
@@ -77,8 +79,8 @@ Arcana
 
 ```
 Death   ○○○○○
-Fate    ○○○○○ (Ruling)
-Forces  ○○○○○
+Fate    ●○○○○ (Ruling)
+Forces  ○○○○○ (Inferior)
 Life    ○○○○○
 Matter  ○○○○○
 Mind    ○○○○○

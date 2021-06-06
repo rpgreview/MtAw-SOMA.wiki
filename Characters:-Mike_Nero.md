@@ -5,6 +5,7 @@ Michael Nero
 * Concept: Strung Out Paramedic
 * Virtue:  Faith: Michael has faith that in preserving life, he gives meaning to his own.
 * Vice:    Painkiller Addiction
+* Path:    Moros
 
 Aspirations:
 
@@ -13,7 +14,7 @@ Obsessions:
 
 Unspent XP:
 * Normal XP: 1
-* Arcane XP: 1
+* Arcane XP: 3
 
 
 Attributes
@@ -75,11 +76,11 @@ Arcana
 ------
 
 ```
-Death   ○○○○○
+Death   ○○○○○ (Ruling)
 Fate    ○○○○○
 Forces  ○○○○○
 Life    ○○○○○
-Matter  ○○○○○
+Matter  ○○○○○ (Ruling)
 Mind    ○○○○○
 Prime   ○○○○○
 Space   ○○○○○

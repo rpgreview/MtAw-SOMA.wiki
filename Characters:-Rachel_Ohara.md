@@ -15,8 +15,8 @@ Obsessions:
 * Collapse of the USSR
 
 Unspent XP:
-* Normal XP: 4
-* Arcane XP: 1
+* Normal XP: 5
+* Arcane XP: 2
 
 
 Attributes
@@ -76,9 +76,9 @@ Arcana
 ------
 
 ```
-Death   ○○○○○
+Death   ○○○○○ (Inferior)
 Fate    ○○○○○
-Forces  ○○○○○ (Ruling)
+Forces  ●○○○○ (Ruling)
 Life    ○○○○○
 Matter  ○○○○○
 Mind    ○○○○○
