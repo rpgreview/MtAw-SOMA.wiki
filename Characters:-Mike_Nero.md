@@ -10,7 +10,6 @@ Michael Nero
 Aspirations:
 
 Obsessions:
-* Askuanebi
 
 Unspent XP:
 * Normal XP: 1
