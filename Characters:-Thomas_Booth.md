@@ -90,7 +90,7 @@ Mind    ○○○○○
 Prime   ○○○○○
 Space   ○○○○○
 Spirit  ○○○○○
-Time    ○○○○○ (Ruling)
+Time    ●●○○○ (Ruling)
 ```
 
 
