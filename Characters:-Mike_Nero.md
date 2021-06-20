@@ -83,7 +83,7 @@ Matter  ○○○○○ (Ruling)
 Mind    ○○○○○
 Prime   ○○○○○
 Space   ○○○○○
-Spirit  ○○○○○
+Spirit  ○○○○○ (Inferior)
 Time    ○○○○○
 ```
 
