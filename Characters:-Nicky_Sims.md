@@ -1,22 +1,22 @@
-Nishan "Nicky Sims" Sadoyan
-===========================
+Nishan "Nicky Sims" Sadoyan (Shadow Name: Prince Alexander Mirza)
+=================================================================
 
 * Player:  Lev
 * Concept: Small Time Hood
 * Virtue:  Fortitude. Nicky has a somewhat stoic, “it is what it is” mentality about hardship.
 * Vice:    Wrath. Nishan tries to remain hopeful, to believe in another way, but his life has continually presented him with obstacles that needed to be knocked down.
 * Path:    Mastigos
+* Order:   Adamantine Arrow
 
 Aspirations:
 - Put a bad guy in hospital
 - Find out what's up with Anton's guns
 
 Obsessions:
-* The soviet space program: a metaphysical perspective
 
 Unspent XP:
 * Normal XP: 2
-* Arcane XP: 4
+* Arcane XP: 5
 
 
 Attributes
@@ -51,7 +51,7 @@ Academics              ○○○○○      Athletics (Escape)    ●●○○�
 Computer               ●○○○○      Brawl                 ●●○○○      Empathy      ○○○○○
 Crafts                 ●○○○○      Drive                 ○○○○○      Expression   ○○○○○
 Investigation (Casing) ●●○○○      Firearms              ●○○○○      Intimidation ●●○○○
-Medicine               ○○○○○      Larceny (Lockpicking) ●●●○○      Persuasion   ●○○○○
+Medicine               ●○○○○      Larceny (Lockpicking) ●●●○○      Persuasion   ●○○○○
 Occult                 ○○○○○      Stealth               ●○○○○      Socialize    ○○○○○
 Politics               ○○○○○      Survival              ●○○○○      Streetwise   ●●○○○
 Science                ○○○○○      Weaponry              ●○○○○      Subterfuge   ●●○○○
@@ -69,6 +69,8 @@ Alternate Identity                           ●●○○○
 Library                                      ●○○○○
 Professional Training (Criminal)             ●○○○○
 Contacts (Black Market, Security/Locksmiths) ●●○○○
+Order Status (Adamantine Arrow)              ●●○○○
+Grimoire (Mental Shield, Isolation)          ●○○○○
 ```
 
 
@@ -81,9 +83,9 @@ Fate    ○○○○○ (Inferior)
 Forces  ○○○○○
 Life    ○○○○○
 Matter  ○○○○○
-Mind    ○○○○○ (Ruling)
+Mind    ●○○○○ (Ruling)
 Prime   ○○○○○
-Space   ●○○○○ (Ruling)
+Space   ●●○○○ (Ruling)
 Spirit  ○○○○○
 Time    ○○○○○
 ```
@@ -98,7 +100,9 @@ None
 Praxes
 ------
 
-None
+```
+Break Boundary
+```
 
 
 Gear
@@ -153,3 +157,5 @@ Nicky is a thickly built, hirsute man who stands a few inches under six feet tal
 ### Roleplaying Hints
 
 You do your best to fit in. Nicky doesn’t want to be remembered as “that foreign guy.” Despite your Armenian accent, you try hard to be seen as American. Part of this is an attempt to forget your past and make a new life here in the United States, but another part of it is camouflage. You know Rachel is a cop, and the last thing you want is for her to find out about your extra-curricular activities. You don’t actually want to be a criminal, but you will always do what’s necessary to survive, and crime is where your skills lie.
+
+Nicky has vowed to protect the secrets of the Adamantine Arrow, uphold the Order's tenets, and honour its rulings.

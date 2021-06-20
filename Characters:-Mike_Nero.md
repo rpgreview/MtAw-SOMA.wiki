@@ -1,11 +1,12 @@
-Michael Nero
-============
+Michael Nero (Shadow Name: Marcus Aurelius)
+===========================================
 
 * Player:  Jay
 * Concept: Strung Out Paramedic
 * Virtue:  Faith: Michael has faith that in preserving life, he gives meaning to his own.
 * Vice:    Painkiller Addiction
 * Path:    Moros
+* Order:   Mysterium
 
 Aspirations:
 - Save a life
@@ -16,8 +17,8 @@ Obsessions:
 * The mysterious villa which serves as lodge for the New England Wizards (NEW)
 
 Unspent XP:
-* Normal XP: 1
-* Arcane XP: 3
+* Normal XP: 2
+* Arcane XP: 1
 
 
 Attributes
@@ -65,13 +66,15 @@ Merits
 ------
 
 ```
-Status (Paramedic)        ●○○○○
-Tolerance for Biology     ●○○○○
-Resources                 ●●●●●
-Good Time Management      ●○○○○
-Prof Training (Paramedic) ●●○○○
-Contacts (Doctors, Cops)  ●●○○○
-Library                   ●○○○○
+Status (Paramedic)                ●○○○○
+Tolerance for Biology             ●○○○○
+Resources                         ●●●●●
+Good Time Management              ●○○○○
+Prof Training (Paramedic)         ●●○○○
+Contacts (Doctors, Cops)          ●●○○○
+Library                           ●○○○○
+Order Status (Mysterium)          ●●○○○
+Safe Place (Hill Manor Penthouse) ●●●○○
 ```
 
 
@@ -79,11 +82,11 @@ Arcana
 ------
 
 ```
-Death   ○○○○○ (Ruling)
+Death   ●●○○○ (Ruling)
 Fate    ○○○○○
 Forces  ○○○○○
 Life    ○○○○○
-Matter  ○○○○○ (Ruling)
+Matter  ●●●○○ (Ruling)
 Mind    ○○○○○
 Prime   ○○○○○
 Space   ○○○○○
@@ -101,7 +104,9 @@ None
 Praxes
 ------
 
-None
+```
+Remote Control
+```
 
 
 Gear
@@ -150,3 +155,5 @@ Michael has a gaunt look to him, like he doesn’t get nearly enough sleep. His 
 ### Roleplaying Hints
 
 You look like you don’t get enough sleep because you seriously don’t get enough sleep. Between the wonky hours of driving an ambulance and the dreams, you have severe insomnia most of the time. You’re tempted to blow off the ghost thing as hallucinations, whether from the drugs or the sleep deprivation, you don’t know.
+
+Michael has vowed to protect the secrets of the Mysterium, uphold the Order's tenets, and honour its rulings.

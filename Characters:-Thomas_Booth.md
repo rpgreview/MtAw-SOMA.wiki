@@ -1,11 +1,12 @@
-Thomas Booth
-============
+Thomas Booth (Shadow Name: Moripilude)
+======================================
 
 * Player:  Michael
 * Concept: Rugged Librarian
 * Virtue:  Charity. Thomas can't resist helping those in need.
 * Vice:    Lust. Thomas has a definite weakness for the ladies.
 * Path:    Acanthus
+* Order:   Mysterium
 
 Aspirations:
 - Acquire an impressive item to hang in apartment.
@@ -16,7 +17,7 @@ Obsessions:
 * Esoteric subtexts in the writings of Nathaniel Hawthorne
 
 Unspent XP:
-* Normal XP: 3
+* Normal XP: 1
 * Arcane XP: 3
 
 
@@ -54,7 +55,7 @@ Crafts                   ○○○○○      Drive               ○○○○�
 Investigation            ●●○○○      Firearms            ○○○○○      Intimidation       ○○○○○
 Medicine                 ○○○○○      Larceny             ○○○○○      Persuasion (Flirt) ●○○○○
 Occult                   ●●○○○      Stealth             ○○○○○      Socialize          ●●●○○
-Politics                 ○○○○○      Survival            ○○○○○      Streetwise         ●○○○○
+Politics                 ○○○○○      Survival            ●○○○○      Streetwise         ●○○○○
 + Science                ●○○○○      Weaponry            ○○○○○      Subterfuge         ○○○○○
 
 + Professional Training Asset Skills
@@ -71,6 +72,8 @@ Contacts (Academics, Sports Journalists) ●●○○○
 Library                                  ●○○○○
 Trained Observer                         ●○○○○
 Fame                                     ●○○○○
+Inheritance (Descended from Salem Witch) ●●○○○
+Order Status (Mysterium)                 ●●○○○
 ```
 
 
@@ -100,7 +103,9 @@ None
 Praxes
 ------
 
-None
+```
+Perfect Timing
+```
 
 
 Gear
@@ -144,3 +149,5 @@ Thomas is a wiry man of average height, with brown hair. He plays to his strengt
 ### Roleplaying Hints
 
 You’re smart, but not in a pedantic way. You use your observational skills and knowledge to surprise and impress people, particularly girls, not to make them feel stupid. On the other hand, you’re nearly as comfortable on the field as in the library, so you’re not afraid to get your hands dirty.
+
+Thomas has vowed to protect the secrets of the Mysterium, uphold the Order's tenets, and honour its rulings.

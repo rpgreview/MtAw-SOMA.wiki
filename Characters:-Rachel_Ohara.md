@@ -1,11 +1,12 @@
-Rachel O'Hara
-=============
+Rachel O'Hara (Shadow Name: Sphinx)
+===================================
 
 * Player:  Andrew
 * Concept: Old-fashioned Cop
 * Virtue:  Justice. Rachel feels fulfilled when things go right and justice is served.
 * Vice:    Alcoholic
 * Path:    Obrimos
+* Order:   Silver Ladder
 
 Aspirations:
 - Bring down a powerful crime boss
@@ -15,8 +16,8 @@ Obsessions:
 * Collapse of the USSR
 
 Unspent XP:
-* Normal XP: 5
-* Arcane XP: 2
+* Normal XP: 1
+* Arcane XP: 0
 
 
 Attributes
@@ -49,12 +50,12 @@ Skills
 ```
 Academics (Law)              ●○○○○      Athletics        ●●●○○      Animal Ken   ○○○○○
 Computer                     ●○○○○      Brawl            ●●○○○      Empathy      ●○○○○
-Crafts                       ○○○○○      Drive            ●○○○○      Expression   ○○○○○
-Investigation (Crime Scenes) ●●●●○      + Firearms       ●●●○○      Intimidation ●●○○○
-Medicine                     ○○○○○      Larceny          ●○○○○      Persuasion   ○○○○○
+Crafts                       ○○○○○      Drive            ●○○○○      Expression   ●○○○○
+Investigation (Crime Scenes) ●●●●○      + Firearms       ●●●●○      Intimidation ●●○○○
+Medicine                     ○○○○○      Larceny          ●○○○○      Persuasion   ●○○○○
 Occult                       ○○○○○      Stealth          ○○○○○      Socialize    ○○○○○
 Politics                     ●○○○○      Survival         ○○○○○      + Streetwise ●○○○○
-Science                      ○○○○○      Weaponry (Clubs) ●○○○○      Subterfuge   ○○○○○
+Science                      ○○○○○      Weaponry (Clubs) ●○○○○      Subterfuge   ●○○○○
 
 + Professional Training Asset Skills
 ```
@@ -64,11 +65,12 @@ Merits
 ------
 
 ```
-Prof Training (Police)    ●●○○○
-Status (Police)           ●●○○○
-Police Tactics            ●●●○○
-Contacts (Lawyers, Gangs) ●●○○○
-Serpentine                ●○○○○
+Prof Training (Police)       ●●○○○
+Status (Police)              ●●○○○
+Police Tactics               ●●●○○
+Contacts (Lawyers, Gangs)    ●●○○○
+Serpentine                   ●●○○○
+Order Status (Silver Ladder) ●●○○○
 ```
 
 
@@ -78,11 +80,11 @@ Arcana
 ```
 Death   ○○○○○ (Inferior)
 Fate    ○○○○○
-Forces  ●○○○○ (Ruling)
+Forces  ●●●○○ (Ruling)
 Life    ○○○○○
-Matter  ○○○○○
+Matter  ○○○○○ (Inferior)
 Mind    ○○○○○
-Prime   ○○○○○ (Ruling)
+Prime   ●●●○○ (Ruling)
 Space   ○○○○○
 Spirit  ○○○○○
 Time    ○○○○○
@@ -98,7 +100,9 @@ None
 Praxes
 ------
 
-None
+```
+Control Fire
+```
 
 
 Gear
@@ -143,3 +147,5 @@ Rachel has shoulder-length brown hair that she usually keeps pulled back into a 
 ### Roleplaying Hints
 
 You’re constantly trying to prove yourself. You grew up on the crossroads between two worlds, and you were never quite good enough for either. So you have to be better than both. Given the situation here, your first priority is to gather survivors and protect them while leading your people out of this.
+
+Rachel has vowed to protect the secrets of the Silver Ladder, uphold the Order's tenets, and honour its rulings.
