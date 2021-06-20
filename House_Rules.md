@@ -219,3 +219,16 @@ Thus the choices of Inferior Arcanum per Path are like so:
 Possible additional house rule (TBD):
 
 * If you take a *second* Inferior Arcanum when signing the Watchtower of your Path, you immediately acquire a free dot in one of your Ruling Arcana.
+
+
+Getting Up To Speed
+----
+
+We started with Chronicles of Darkness characters, but Mage characters usually start with six Arcana dots.
+Let's make the initial hurdle a little easier.
+While your total Arcana dots is less than six:
+
+* You may purchase Ruling Arcana dots for only 1XP.
+* You may purchase Common Arcana dots for only 2XP.
+
+(Inferior Arcana still cost the usual amount of 4XP.)
