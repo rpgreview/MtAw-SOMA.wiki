@@ -11,7 +11,6 @@ Michael Nero (Shadow Name: Marcus Aurelius)
 Aspirations:
 - Save a life
 - Find a magic book or teacher
-- Buy the Hill Manor penthouse
 
 Obsessions:
 * The mysterious villa which serves as lodge for the New England Wizards (NEW)
