@@ -9,6 +9,14 @@ Experience: Communal yet Individual; Stable yet Flexible
 If your character is removed from play due to death or madness, your new character will receive the same amount of experience as the old one.
 Any outstanding beats which haven't been converted to XP yet are still lost.
 
+When creating a new character, you can spend 12XP to begin as a Mage, using the *Mage: The Awakening* (Second Edition) rules.
+If you prefer more flexibility, you can keep those 12XP and start as an Awakened *Chronicles of Darkness* character, which provides:
+
+* Gnosis 1
+* One dot in each ruling Arcanum, plus another Ruling dot per Inferior Arcanum (see [Path Symmetry](#path-symmetry)).
+* Up to two dots in Order Status, dependent on swearing an oath and demonstrating proficiency in the Order's Rote Skills (see [Order Status](#order-status)).
+* Until you reach a total of six Arcana dots, you may buy additional Ruling Arcana for 1XP per dot, and additional Common Arcana for 2XP per dot.
+
 ### Reliable XP increases
 
 * All players will receive one XP per gaming session they attend.
@@ -216,7 +224,7 @@ Thus the choices of Inferior Arcanum per Path are like so:
 * Acanthus: Forces or Prime.
 * Thyrsus: Space or Mind.
 
-Possible additional house rule (TBD):
+Furthermore:
 
 * If you take a *second* Inferior Arcanum when signing the Watchtower of your Path, you immediately acquire a free dot in one of your Ruling Arcana.
 
