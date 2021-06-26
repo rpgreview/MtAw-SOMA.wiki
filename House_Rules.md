@@ -99,6 +99,7 @@ By spending two successes at once, you gain access to more substantial Transmogr
 
 * Swap one Rote for another.
 * Swap one Praxis for another.
+* Move one Skill dot to any other Skill.
 
 By spending five successes at once, you gain access to even more substantial Transmogrification effects:
 
