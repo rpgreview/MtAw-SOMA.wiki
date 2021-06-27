@@ -16,7 +16,7 @@ Obsessions:
 * Collapse of the USSR
 
 Unspent XP:
-* Normal XP: 1
+* Normal XP: 3
 * Arcane XP: 0
 
 
@@ -50,12 +50,12 @@ Skills
 ```
 Academics (Law)              ●○○○○      Athletics        ●●●○○      Animal Ken   ○○○○○
 Computer                     ●○○○○      Brawl            ●●○○○      Empathy      ●○○○○
-Crafts                       ○○○○○      Drive            ●○○○○      Expression   ●○○○○
+Crafts                       ○○○○○      Drive            ●○○○○      Expression   ○○○○○
 Investigation (Crime Scenes) ●●●●○      + Firearms       ●●●●○      Intimidation ●●○○○
-Medicine                     ○○○○○      Larceny          ●○○○○      Persuasion   ●○○○○
+Medicine                     ○○○○○      Larceny          ●○○○○      Persuasion   ○○○○○
 Occult                       ○○○○○      Stealth          ○○○○○      Socialize    ○○○○○
 Politics                     ●○○○○      Survival         ○○○○○      + Streetwise ●○○○○
-Science                      ○○○○○      Weaponry (Clubs) ●○○○○      Subterfuge   ●○○○○
+Science                      ○○○○○      Weaponry (Clubs) ●○○○○      Subterfuge   ○○○○○
 
 + Professional Training Asset Skills
 ```
@@ -70,7 +70,7 @@ Status (Police)              ●●○○○
 Police Tactics               ●●●○○
 Contacts (Lawyers, Gangs)    ●●○○○
 Serpentine                   ●●○○○
-Order Status (Silver Ladder) ●●○○○
+Order Status (Silver Ladder) ●○○○○
 ```
 
 

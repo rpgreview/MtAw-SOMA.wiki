@@ -15,7 +15,7 @@ Aspirations:
 Obsessions:
 
 Unspent XP:
-* Normal XP: 2
+* Normal XP: 1
 * Arcane XP: 5
 
 

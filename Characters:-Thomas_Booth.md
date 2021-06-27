@@ -17,7 +17,7 @@ Obsessions:
 * Esoteric subtexts in the writings of Nathaniel Hawthorne
 
 Unspent XP:
-* Normal XP: 1
+* Normal XP: 0
 * Arcane XP: 3
 
 
