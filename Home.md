@@ -35,8 +35,8 @@ While most people remain almost wilfully oblivious, it's not possible to unsee t
 Characters
 ----
 
+* [[Anita Talis|Characters:-Anita_Talis]]
 * [[Mike Nero|Characters:-Mike_Nero]]
 * [[Nicky Sims|Characters:-Nicky_Sims]]
 * [[Rachel O'Hara|Characters:-Rachel_Ohara]]
 * [[Thomas Booth|Characters:-Thomas_Booth]]
-
