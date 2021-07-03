@@ -40,7 +40,7 @@ Size:          5 ●●●●●○○○○○
 Speed:        10 ●●●●●●●●●●
 Defense:       6 ●●●●●●○○○○
 Initiative:    6 ●●●●●●○○○○
-Perception:    6 ●●●●●●○○○○
+Perception:    6 ●●●●●●○○○○ (9-again)
 Recovery:      4 ●●●●○○○○○○
 ```
 
