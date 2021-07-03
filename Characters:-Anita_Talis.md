@@ -9,6 +9,9 @@ Anita Talis (Shadow Name: Aristekha)
 * Order:   Guardians of the Veil
 
 Aspirations:
+- Write an exposé about corruption in Concord
+- Change someone's mood with a song
+- Recruit someone into the Guardians of the Veil
 
 Obsessions:
 * Awakening
