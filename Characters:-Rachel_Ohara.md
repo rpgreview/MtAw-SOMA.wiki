@@ -32,7 +32,7 @@ Attributes
 Gnosis:        1 ●○○○○○○○○○
 Health:        7 ●●●●●●●○○○
 Willpower:     5 ●●●●●○○○○○
-Wisdom:        6 ●●●●●●○○○○ (Understanding)
+Wisdom:        5 ●●●●●○○○○○ (Understanding)
 
 Size:          5 ●●●●●○○○○○
 Speed:         9 ●●●●●●●●●○
