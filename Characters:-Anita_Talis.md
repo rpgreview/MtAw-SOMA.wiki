@@ -17,7 +17,7 @@ Obsessions:
 * Awakening
 
 Unspent XP:
-* Normal XP: 0
+* Normal XP: 1
 * Arcane XP: 0
 
 
@@ -116,6 +116,12 @@ Praxes
 ```
 Speak With Beasts
 ```
+
+
+Nimbus
+------
+
+Petrichor
 
 
 Gear

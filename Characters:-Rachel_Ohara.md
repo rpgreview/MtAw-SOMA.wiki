@@ -9,15 +9,14 @@ Rachel O'Hara (Shadow Name: Sphinx)
 * Order:   Silver Ladder
 
 Aspirations:
-- Bring down a powerful crime boss
-- Go for a week without drinking
+- Arrest someone
 
 Obsessions:
 * Collapse of the USSR
 
 Unspent XP:
-* Normal XP: 3
-* Arcane XP: 0
+* Normal XP: 1
+* Arcane XP: 1
 
 
 Attributes
@@ -55,7 +54,7 @@ Investigation (Crime Scenes) ●●●●○      + Firearms       ●●●●�
 Medicine                     ○○○○○      Larceny          ●○○○○      Persuasion   ○○○○○
 Occult                       ○○○○○      Stealth          ○○○○○      Socialize    ○○○○○
 Politics                     ●○○○○      Survival         ○○○○○      + Streetwise ●○○○○
-Science                      ○○○○○      Weaponry (Clubs) ●○○○○      Subterfuge   ○○○○○
+Science                      ○○○○○      Weaponry (Clubs) ●○○○○      Subterfuge   ●○○○○
 
 + Professional Training Asset Skills
 ```
@@ -103,6 +102,12 @@ Praxes
 ```
 Control Fire
 ```
+
+
+Nimbus
+------
+
+Hot glowing
 
 
 Gear

@@ -13,9 +13,10 @@ Aspirations:
 - Find out what's up with Anton's guns
 
 Obsessions:
+* The fabled grimoire of Prince Alexander Mirza of Georgia
 
 Unspent XP:
-* Normal XP: 1
+* Normal XP: 2
 * Arcane XP: 5
 
 
@@ -103,6 +104,12 @@ Praxes
 ```
 Break Boundary
 ```
+
+
+Nimbus
+------
+
+Temporal distortion; deja vu.
 
 
 Gear
