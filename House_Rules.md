@@ -125,7 +125,7 @@ Well, according to the default rules, the tougher character takes longer to rega
 We add a new stat: Recovery = Resolve + Stamina.
 The following mechanics apply:
 
-* All Medicare Care rolls now have a target number of 10 regardless of patient Size + Stamina.
+* All Medical Care rolls now have a target number of 10 regardless of patient Size + Stamina.
 * Recovery adds dice to Medical Care rolls. (They can't be applied without someone, maybe yourself, doing medical care at the same time.)
 * Instead of automatically recovering one point every 15mins/2days/1wk, use those time periods for performing a reflexive Recovery roll where each success heals that many points.
 
