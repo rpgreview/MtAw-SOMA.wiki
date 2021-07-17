@@ -95,6 +95,8 @@ Successes can be spent in the following ways:
 
 Any XP reset or liquidated from these abilities is returned as the same type it was spent as.
 
+By spending a number of successes equal to your current Wisdom, you can gain a point of Wisdom.
+
 By spending two successes at once, you gain access to more substantial Transmogrification effects:
 
 * Swap one Rote for another.
