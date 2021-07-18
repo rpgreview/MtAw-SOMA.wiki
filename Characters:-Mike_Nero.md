@@ -17,7 +17,7 @@ Obsessions:
 * The mysterious villa which serves as lodge for the New England Wizards (NEW)
 
 Unspent XP:
-* Normal XP: 3
+* Normal XP: 1
 * Arcane XP: 1
 
 
@@ -31,7 +31,7 @@ Attributes
 | Resolve      ●●○○○ | Stamina      ●●●○○ | Composure    ●●●●● |
 +--------------------+--------------------+--------------------+
 
-Gnosis:        1 ●○○○○○○○○○
+Gnosis:        2 ●●○○○○○○○○
 Health:        8 ●●●●●●●●○○
 Willpower:     7 ●●●●●●●○○○
 Wisdom:        7 ●●●●●●●○○○ (Understanding)
@@ -105,6 +105,7 @@ Praxes
 ------
 
 ```
+Detect Substance
 Remote Control
 ```
 
