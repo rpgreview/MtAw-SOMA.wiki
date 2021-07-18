@@ -243,3 +243,43 @@ While your total Arcana dots is less than six:
 * You may purchase Common Arcana dots for only 2XP.
 
 (Inferior Arcana still cost the usual amount of 4XP.)
+
+
+Hubris Survivalism
+----
+
+In the core rules, it costs 2XP to increase Wisdom by a dot, and yet Wisdom is a constantly depleting resource.
+We prefer that when players sink XP into a resource for their character, this should be a relatively permanent improvement, rather than something which could be stripped away based on a dice roll.
+
+It makes sense that characters with high Wisdom could quickly lose it through unwise choices, but it also makes sense that someone already running low on Wisdom could make modest changes to improve their position.
+It makes least sense of all that someone stripped to minimal wisdom through dice rolls would then need to spend a lot of XP just to come back to normalcy, only to risk losing it again on yet more dice rolls.
+We attempt to ameliorate this.
+
+### Wisdom recovery is easier when Wisdom is low
+
+Rather than a flat 2 Arcane XP, increasing Wisdom costs a number of Arcane Beats equal to the current Wisdom.
+You can also trade in 1 Arcane XP for 5 Arcane Beats for the purpose of this rule.
+
+For someone who already has high Wisdom, this is approximately the same cost as the default rules, since 2XP is equivalent to 10 Beats.
+On the other hand, for a character at risk of Madness, it now only takes 1XP to claw their way back from the edge.
+
+### ΦΛΕΓΕΙ ΓΑΡ ΠΕΡΙ ΜΟΥ Ο ΑCΤΗΡ ΤΩΝ ΠΕΝΤΕ
+
+Even amongst Sleepers, any elementary exposure to magical practice will come with instructions for the performance of "banishing rituals", such as the Lesser Banishing Ritual of the Pentagram [1], and the recommendation to perform such a ritual daily.
+
+When performed by Sleepers, these rituals merely provide a way to attract, screen or protect people who have potential; or a Sleeper may use them as a type of Meditation (CofD p75).
+Yet, the proliferation of mundane banishing rituals didn't appear out of nowhere: they do indicate steps which the Awakened take to fortify themselves against the dangers of Hubris and Paradox.
+
+Similar to Meditation, a Mage may fortify themselves using a Banishing Ritual.
+A Banishing Ritual is an extended action with a pool of Presence + Occult + Gnosis, target successes 5 and an interval of 10 minutes.
+Yantras such as Tools and Concentration may be used, and a Sanctum offers the usual bonus to Gnosis.
+
+Effective performance of a Banishing Ritual requires the ability to move freely and vocalize loudly.
+If you are in a cramped or cluttered space, or if you are unwilling or unable to attract attention with the sound of your voice, suffer -2 (cumulative) to the dice roll.
+
+After a Banishing Ritual is complete, for the next 24 hours, the character may spend Willpower for Act of Hubris checks and to suppress any Paradox rolls.
+
+* For Act of Hubris checks, spending a Willpower point in this way adds +3 to the dice pool.
+* For Paradox rolls, spending Willpower subtracts 3 dice from the Paradox dice pool.
+
+[1] https://www.youtube.com/watch?v=RK14DqNobeg
