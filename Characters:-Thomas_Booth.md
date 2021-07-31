@@ -10,7 +10,6 @@ Thomas Booth (Shadow Name: Moripilude)
 
 Aspirations:
 - Acquire an impressive item to hang in apartment.
-- Get Natasha accepted by my posh New England parents.
 - Meet someone with connection to Salem witch trials, preferably someone who was actually there ;)
 
 Obsessions:
