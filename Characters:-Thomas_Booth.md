@@ -13,7 +13,7 @@ Aspirations:
 - Meet someone with connection to Salem witch trials, preferably someone who was actually there ;)
 
 Obsessions:
-* Esoteric subtexts in the writings of Nathaniel Hawthorne
+* 17th century New England witch trials
 
 Unspent XP:
 * Normal XP: 0
