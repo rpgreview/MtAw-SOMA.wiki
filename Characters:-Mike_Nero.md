@@ -11,14 +11,13 @@ Michael Nero (Shadow Name: Marcus Aurelius)
 Aspirations:
 - Save a life
 - Find a magic book or teacher
-- Discover and explain a Mystery
 
 Obsessions:
-* The mysterious villa which serves as lodge for the New England Wizards (NEW)
+* Secret History of the USA
 
 Unspent XP:
 * Normal XP: 1
-* Arcane XP: 1
+* Arcane XP: 2
 
 
 Attributes

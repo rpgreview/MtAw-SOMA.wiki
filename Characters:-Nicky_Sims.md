@@ -16,8 +16,8 @@ Obsessions:
 * The fabled grimoire of Prince Alexander Mirza of Georgia
 
 Unspent XP:
-* Normal XP: 3
-* Arcane XP: 6
+* Normal XP: 4
+* Arcane XP: 7
 
 
 Attributes
@@ -124,6 +124,7 @@ Equipment          Durability   Structure         Size       Cost
 Weapon/Attack      Dmg    Short Medium   Long   Clip   Init    Str   Size
 .38 Special          1       20     40     80      6      0      2      1
 Runed Dagger         0        0      0      0      0     -1      1      1
+Siderite Longsword   4        0      0      0      0     -2      3      3
 ```
 
 

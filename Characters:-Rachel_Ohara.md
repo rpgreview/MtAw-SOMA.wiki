@@ -10,13 +10,14 @@ Rachel O'Hara (Shadow Name: Sphinx)
 
 Aspirations:
 - Arrest someone
+- Show leadership in a challenging situation
 
 Obsessions:
 * Collapse of the USSR
 
 Unspent XP:
 * Normal XP: 2
-* Arcane XP: 2
+* Arcane XP: 4
 
 
 Attributes
