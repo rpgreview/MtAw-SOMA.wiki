@@ -11,6 +11,7 @@ Nishan "Nicky Sims" Sadoyan (Shadow Name: Prince Alexander Mirza)
 Aspirations:
 - Put a bad guy in hospital
 - Find out what's up with Anton's guns
+- Get to know Natasha better
 
 Obsessions:
 * The fabled grimoire of Prince Alexander Mirza of Georgia
