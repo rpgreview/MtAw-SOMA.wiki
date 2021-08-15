@@ -117,7 +117,7 @@ Gear
 ----
 
 ```
-Equipment          Durability   Structure         Size       Cost
+Equipment            Durability   Structure         Size       Cost
 1yr membership, MoRI          1           1            1          2
 ```
 

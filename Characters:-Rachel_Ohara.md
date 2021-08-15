@@ -117,7 +117,7 @@ Gear
 ----
 
 ```
-Equipment          Durability   Structure         Size       Cost
+Equipment            Durability   Structure         Size       Cost
 (None)
 ```
 

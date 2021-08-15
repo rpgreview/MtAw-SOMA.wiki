@@ -128,8 +128,8 @@ Gear
 ----
 
 ```
-Equipment          Durability   Structure         Size       Cost
-Guitar                      2           3            3          2
+Equipment            Durability   Structure         Size       Cost
+Guitar                        2           3            3          2
 ```
 
 ```
