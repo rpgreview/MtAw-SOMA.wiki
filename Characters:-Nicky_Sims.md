@@ -17,8 +17,8 @@ Obsessions:
 * The fabled grimoire of Prince Alexander Mirza of Georgia
 
 Unspent XP:
-* Normal XP: 4
-* Arcane XP: 7
+* Normal XP: 0
+* Arcane XP: 1
 
 
 Attributes
@@ -51,12 +51,12 @@ Skills
 ```
 Academics              ○○○○○      Athletics (Escape)    ●●○○○      Animal Ken   ○○○○○
 Computer               ●○○○○      Brawl                 ●●○○○      Empathy      ○○○○○
-Crafts                 ●○○○○      Drive                 ○○○○○      Expression   ○○○○○
+Crafts                 ●○○○○      Drive                 ●○○○○      Expression   ○○○○○
 Investigation (Casing) ●●○○○      Firearms              ●○○○○      Intimidation ●●○○○
 Medicine               ●○○○○      Larceny (Lockpicking) ●●●○○      Persuasion   ●○○○○
 Occult                 ○○○○○      Stealth               ●○○○○      Socialize    ○○○○○
 Politics               ○○○○○      Survival              ●○○○○      Streetwise   ●●○○○
-Science                ○○○○○      Weaponry              ●○○○○      Subterfuge   ●●○○○
+Science                ●○○○○      Weaponry              ●●○○○      Subterfuge   ●●○○○
 ```
 
 
@@ -85,7 +85,7 @@ Fate    ○○○○○ (Inferior)
 Forces  ○○○○○
 Life    ○○○○○
 Matter  ○○○○○
-Mind    ●○○○○ (Ruling)
+Mind    ●●○○○ (Ruling)
 Prime   ○○○○○
 Space   ●●○○○ (Ruling)
 Spirit  ○○○○○
@@ -141,7 +141,7 @@ Notes
 
 Nishan grew up a nomad. His father kept him moving, from one score to the next, across the rapidly changing landscape of the former Soviet Union. He sat in the back of a Lada Niva playing with toys while his father brokered drug deals in Gori. As a teen, he kept a lookout for Russian authorities while his father broke into a house in Moscow. When they came, he ran.
 
-For a while, he bounced around the region on his own, stealing food to get by, squatting in abandoned factories and half-finished “luxury” apartment buildings. Eventually he fell into a smuggling operation and ended up on a ship bound for Canada. From there, he snuck across the border into the United States, and eventually wound up here.
+For a while, he bounced around the region on his own, stealing food to get by, squatting in abandoned factories and half-finished “luxury” apartment buildings. Eventually, he fell into a smuggling operation and ended up on a ship bound for Canada. From there, he snuck across the border into the United States, and eventually wound up here.
 
 Nishan tried to go legit. He called in a favor with someone he’d known in Chambarak, and got himself decent papers. He got a job, working in a convenience store on the late shift. People liked “Nicky,” and Nicky liked people. Everything was going well, life was boring and predictable and oh, so peaceful.
 
