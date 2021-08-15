@@ -17,7 +17,7 @@ Obsessions:
 * Awakening
 
 Unspent XP:
-* Normal XP: 1
+* Normal XP: 2
 * Arcane XP: 1
 
 

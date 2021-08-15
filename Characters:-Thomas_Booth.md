@@ -11,13 +11,14 @@ Thomas Booth (Shadow Name: Moripilude)
 Aspirations:
 - Acquire an impressive item to hang in apartment.
 - Meet someone with connection to Salem witch trials, preferably someone who was actually there ;)
+- Acquire a demesne.
 
 Obsessions:
 * 17th century New England witch trials
 
 Unspent XP:
 * Normal XP: 1
-* Arcane XP: 7
+* Arcane XP: 1
 
 
 Attributes
@@ -30,7 +31,7 @@ Attributes
 | Resolve      ●●○○○ | Stamina      ●●○○○ | Composure    ●●●○○ |
 +--------------------+--------------------+--------------------+
 
-Gnosis:        1 ●○○○○○○○○○
+Gnosis:        2 ●●○○○○○○○○
 Health:        7 ●●●●●●●○○○
 Willpower:     5 ●●●●●○○○○○
 Wisdom:        7 ●●●●●●●○○○ (Understanding)
@@ -81,7 +82,7 @@ Arcana
 
 ```
 Death   ○○○○○
-Fate    ●○○○○ (Ruling)
+Fate    ●●○○○ (Ruling)
 Forces  ○○○○○ (Inferior)
 Life    ○○○○○
 Matter  ○○○○○
@@ -89,7 +90,7 @@ Mind    ○○○○○
 Prime   ○○○○○
 Space   ○○○○○
 Spirit  ○○○○○
-Time    ●●○○○ (Ruling)
+Time    ●●●○○ (Ruling)
 ```
 
 
@@ -104,6 +105,7 @@ Praxes
 
 ```
 Perfect Timing
+Postcognition
 ```
 
 

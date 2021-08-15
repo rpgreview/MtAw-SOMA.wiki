@@ -17,8 +17,8 @@ Obsessions:
 * The fabled grimoire of Prince Alexander Mirza of Georgia
 
 Unspent XP:
-* Normal XP: 0
-* Arcane XP: 1
+* Normal XP: 1
+* Arcane XP: 6
 
 
 Attributes
@@ -51,7 +51,7 @@ Skills
 ```
 Academics              ○○○○○      Athletics (Escape)    ●●○○○      Animal Ken   ○○○○○
 Computer               ●○○○○      Brawl                 ●●○○○      Empathy      ○○○○○
-Crafts                 ●○○○○      Drive                 ●○○○○      Expression   ○○○○○
+Crafts                 ●○○○○      Drive                 ○○○○○      Expression   ○○○○○
 Investigation (Casing) ●●○○○      Firearms              ●○○○○      Intimidation ●●○○○
 Medicine               ●○○○○      Larceny (Lockpicking) ●●●○○      Persuasion   ●○○○○
 Occult                 ○○○○○      Stealth               ●○○○○      Socialize    ○○○○○

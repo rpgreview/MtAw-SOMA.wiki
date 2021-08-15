@@ -11,13 +11,14 @@ Michael Nero (Shadow Name: Marcus Aurelius)
 Aspirations:
 - Save a life
 - Find a magic book or teacher
+- Build a golem
 
 Obsessions:
 * Secret History of the USA
 
 Unspent XP:
 * Normal XP: 1
-* Arcane XP: 2
+* Arcane XP: 3
 
 
 Attributes

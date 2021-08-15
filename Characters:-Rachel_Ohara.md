@@ -11,13 +11,14 @@ Rachel O'Hara (Shadow Name: Sphinx)
 Aspirations:
 - Arrest someone
 - Show leadership in a challenging situation
+- Cast a spell using Forces
 
 Obsessions:
 * Collapse of the USSR
 
 Unspent XP:
-* Normal XP: 2
-* Arcane XP: 4
+* Normal XP: 1
+* Arcane XP: 1
 
 
 Attributes
@@ -30,7 +31,7 @@ Attributes
 | Resolve      ●●○○○ | Stamina      ●●○○○ | Composure    ●●●○○ |
 +--------------------+--------------------+--------------------+
 
-Gnosis:        1 ●○○○○○○○○○
+Gnosis:        2 ●●○○○○○○○○
 Health:        7 ●●●●●●●○○○
 Willpower:     5 ●●●●●○○○○○
 Wisdom:        5 ●●●●●○○○○○ (Understanding)
@@ -101,6 +102,7 @@ Praxes
 ------
 
 ```
+Control Electricity
 Control Fire
 ```
 
