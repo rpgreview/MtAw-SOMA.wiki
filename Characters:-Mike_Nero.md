@@ -66,15 +66,17 @@ Merits
 ------
 
 ```
-Status (Paramedic)                ●○○○○
-Tolerance for Biology             ●○○○○
-Resources                         ●●●●●
-Good Time Management              ●○○○○
-Prof Training (Paramedic)         ●●○○○
-Contacts (Doctors, Cops)          ●●○○○
-Library                           ●○○○○
-Order Status (Mysterium)          ●●○○○
-Safe Place (Hill Manor Penthouse) ●●●○○
+Status (Paramedic)                        ●○○○○
+Tolerance for Biology                     ●○○○○
+Resources                                 ●●●●●
+Good Time Management                      ●○○○○
+Prof Training (Paramedic)                 ●●○○○
+Contacts (Doctors, Cops)                  ●●○○○
+Library (Occult)                          ●●○○○
+Grimoire (Quicken Corpse, Golem)          ●○○○○
+Grimoire (Forensic Gaze, Without A Trace) ●○○○○
+Order Status (Mysterium)                  ●●○○○
+Safe Place (Hill Manor Penthouse)         ●●●○○
 ```
 
 
