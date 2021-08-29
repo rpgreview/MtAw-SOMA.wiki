@@ -17,7 +17,7 @@ Obsessions:
 * The fabled grimoire of Prince Alexander Mirza of Georgia
 
 Unspent XP:
-* Normal XP: 1
+* Normal XP: 0
 * Arcane XP: 6
 
 
@@ -96,7 +96,14 @@ Time    ○○○○○
 Rotes
 -----
 
-None
+```
++---------+----------------------------+---------+------------+
+| Arcanum | Spell                      | Creator | Rote Skill |
++---------+----------------------------+---------+------------+
+| Mind ●  | Mental Scan                | Unknown | Occult     |
+| Space ● | The Outward and Inward Eye | Unknown | Occult     |
++---------+----------------------------+---------+------------+
+```
 
 
 Praxes

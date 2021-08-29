@@ -97,7 +97,14 @@ Time    ●●●○○ (Ruling)
 Rotes
 -----
 
-None
+```
++---------+-------------+---------+---------------+
+| Arcanum | Spell       | Creator | Rote Skill    |
++---------+-------------+---------+---------------+
+| Fate ●  | Serendipity | Unknown | Survival      |
+| Time ●  | Divination  | Unknown | Investigation |
++---------+-------------+---------+---------------+
+```
 
 
 Praxes

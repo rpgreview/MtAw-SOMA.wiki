@@ -17,7 +17,7 @@ Obsessions:
 * Awakening
 
 Unspent XP:
-* Normal XP: 2
+* Normal XP: 1
 * Arcane XP: 1
 
 
@@ -104,8 +104,10 @@ Rotes
 | Arcanum  | Spell                 | Creator | Rote Skill |
 +----------+-----------------------+---------+------------+
 | Fate ●   | Quantum Flux          | Unknown | Occult     |
-| Time ●   | Green Light/Red Light | Unknown | Subterfuge |
+| Life ●   | Analyse Life          | Unknown | Survival   |
+| Spirit ● | Exorcist's Eye        | Unknown | Survival   |
 | Spirit ● | Gremlins              | Unknwon | Subterfuge |
+| Time ●   | Green Light/Red Light | Unknown | Subterfuge |
 +----------+-----------------------+---------+------------+
 ```
 

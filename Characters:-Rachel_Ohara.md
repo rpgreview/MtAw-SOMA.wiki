@@ -95,7 +95,14 @@ Time    ○○○○○
 Rotes
 -----
 
-None
+```
++----------+-----------------+---------+---------------+
+| Arcanum  | Spell           | Creator | Rote Skill    |
++----------+-----------------+---------+---------------+
+| Forces ● | Nightvision     | Unknown | Investigation |
+| Prime ●  | Supernal Vision | Unknown | Occult        |
++----------+-----------------+---------+---------------+
+```
 
 
 Praxes

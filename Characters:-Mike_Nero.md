@@ -17,7 +17,7 @@ Obsessions:
 * Secret History of the USA
 
 Unspent XP:
-* Normal XP: 1
+* Normal XP: 0
 * Arcane XP: 3
 
 
@@ -98,7 +98,14 @@ Time    ○○○○○
 Rotes
 -----
 
-None
+```
++----------+---------------------+---------+---------------+
+| Arcanum  | Spell               | Creator | Rote Skill    |
++----------+---------------------+---------+---------------+
+| Death ●  | Speak with the Dead | Unknown | Investigation |
+| Matter ● | Craftsman's Eye     | Unknown | Investigation |
++----------+---------------------+---------+---------------+
+```
 
 
 Praxes
