@@ -115,6 +115,11 @@ Any XP yielded this way do *not* become a permanent part of the player's pool: t
 
 Each Critical Fail imposes a negative persistent Condition on your character, such as Amnesia, Broken, or Madness.
 
+### Freebies are not sacred
+
+When Merit dots are granted as a quest reward, Sanctity of Merits does not apply to those dots.
+Sanctity of Merits only applies to dots purchased with XP.
+
 
 Survivors gonna survive
 ----
