@@ -17,8 +17,8 @@ Obsessions:
 * The fabled grimoire of Prince Alexander Mirza of Georgia
 
 Unspent XP:
-* Normal XP: 0
-* Arcane XP: 6
+* Normal XP: 1
+* Arcane XP: 7
 
 
 Attributes
@@ -73,6 +73,7 @@ Professional Training (Criminal)             ●○○○○
 Contacts (Black Market, Security/Locksmiths) ●●○○○
 Order Status (Adamantine Arrow)              ●●○○○
 Grimoire (Mental Shield, Isolation)          ●○○○○
+Daimonomikon (Brotherhood of the Demon Wind) ●●●○○
 ```
 
 

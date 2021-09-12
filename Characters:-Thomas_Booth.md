@@ -18,7 +18,7 @@ Obsessions:
 
 Unspent XP:
 * Normal XP: 1
-* Arcane XP: 1
+* Arcane XP: 3
 
 
 Attributes
@@ -74,6 +74,7 @@ Trained Observer                         ●○○○○
 Fame                                     ●○○○○
 Inheritance (Descended from Salem Witch) ●●○○○
 Order Status (Mysterium)                 ●●○○○
+Familiar (TBD)                           ●●○○○
 ```
 
 
@@ -126,7 +127,7 @@ Gear
 ----
 
 ```
-Equipment            Durability   Structure         Size       Cost
+Equipment Durability   Structure         Size       Cost
 (None)
 ```
 

@@ -18,7 +18,7 @@ Obsessions:
 
 Unspent XP:
 * Normal XP: 1
-* Arcane XP: 1
+* Arcane XP: 2
 
 
 Attributes
@@ -39,7 +39,7 @@ Wisdom:        5 ●●●●●○○○○○ (Understanding)
 Size:          5 ●●●●●○○○○○
 Speed:         9 ●●●●●●●●●○
 Defense:       5 ●●●●●○○○○○
-Initiative:    5 ●●●●●○○○○○
+Initiative:    7 ●●●●●●●○○○
 Perception:    6 ●●●●●●○○○○
 Recovery:      4 ●●●●○○○○○○
 ```
@@ -72,6 +72,7 @@ Police Tactics               ●●●○○
 Contacts (Lawyers, Gangs)    ●●○○○
 Serpentine                   ●●○○○
 Order Status (Silver Ladder) ●○○○○
+Enhanced Item                ●●●○○
 ```
 
 
@@ -125,7 +126,7 @@ Gear
 
 ```
 Equipment            Durability   Structure         Size       Cost
-(None)
+Amulet of Initiative          4           4            1          5
 ```
 
 ```

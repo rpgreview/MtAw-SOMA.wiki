@@ -17,7 +17,7 @@ Obsessions:
 * Awakening
 
 Unspent XP:
-* Normal XP: 1
+* Normal XP: 2
 * Arcane XP: 1
 
 
@@ -76,6 +76,7 @@ High Speech                        ●○○○○
 Occultation                        ●●○○○
 Alternate Identity                 ●●○○○
 Anonymity                          ●○○○○
+Enhanced Item                      ●●●○○
 ```
 
 
@@ -130,8 +131,10 @@ Gear
 ----
 
 ```
-Equipment            Durability   Structure         Size       Cost
-Guitar                        2           3            3          2
+Equipment              Durability   Structure         Size       Cost
+Guitar                          2           3            3          2
+Cloak of Invisibility           1           3            2          4
+Monocle of Nightvision          1           1            1          3
 ```
 
 ```

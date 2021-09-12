@@ -17,8 +17,8 @@ Obsessions:
 * Secret History of the USA
 
 Unspent XP:
-* Normal XP: 0
-* Arcane XP: 3
+* Normal XP: 1
+* Arcane XP: 4
 
 
 Attributes
@@ -123,11 +123,11 @@ Gear
 ----
 
 ```
-Equipment            Durability   Structure         Size       Cost
-First Aid Kit +1              1           3            2          2
-Crime Scene Kit               2           2            3          2
-Scuba Gear                    2           3            3          2
-Submersible Drone             2           3            2          3
+Equipment         Durability   Structure         Size       Cost
+First Aid Kit +1           1           3            2          2
+Crime Scene Kit            2           2            3          2
+Scuba Gear                 2           3            3          2
+Submersible Drone          2           3            2          3
 ```
 
 ```
