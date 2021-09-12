@@ -106,7 +106,7 @@ Rotes
 | Fate ●   | Quantum Flux          | Unknown | Occult     |
 | Life ●   | Analyse Life          | Unknown | Survival   |
 | Spirit ● | Exorcist's Eye        | Unknown | Survival   |
-| Spirit ● | Gremlins              | Unknwon | Subterfuge |
+| Spirit ● | Gremlins              | Unknown | Subterfuge |
 | Time ●   | Green Light/Red Light | Unknown | Subterfuge |
 +----------+-----------------------+---------+------------+
 ```
