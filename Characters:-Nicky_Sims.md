@@ -7,6 +7,7 @@ Nishan "Nicky Sims" Sadoyan (Shadow Name: Prince Alexander Mirza)
 * Vice:    Wrath. Nishan tries to remain hopeful, to believe in another way, but his life has continually presented him with obstacles that needed to be knocked down.
 * Path:    Mastigos
 * Order:   Adamantine Arrow
+* Nimbus:  Temporal distortion; deja vu.
 
 Aspirations:
 - Put a bad guy in hospital

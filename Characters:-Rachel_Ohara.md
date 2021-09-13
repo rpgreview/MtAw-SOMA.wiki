@@ -7,6 +7,7 @@ Rachel O'Hara (Shadow Name: Sphinx)
 * Vice:    Alcoholic
 * Path:    Obrimos
 * Order:   Silver Ladder
+* Nimbus:  Hot glowing
 
 Aspirations:
 - Arrest someone

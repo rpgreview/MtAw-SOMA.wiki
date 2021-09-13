@@ -7,6 +7,7 @@ Anita Talis (Shadow Name: Aristekha)
 * Vice:    Fickle
 * Path:    Thyrsus
 * Order:   Guardians of the Veil
+* Nimbus:  Petrichor
 
 Aspirations:
 - Write an exposé about corruption in Concord

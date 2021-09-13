@@ -7,6 +7,7 @@ Thomas Booth (Shadow Name: Moripilude)
 * Vice:    Lust. Thomas has a definite weakness for the ladies.
 * Path:    Acanthus
 * Order:   Mysterium
+* Nimbus:  Rural dawn, cold dewy air with a hint of apple blossoms, oats and wood fires
 
 Aspirations:
 - Acquire an impressive item to hang in apartment.
