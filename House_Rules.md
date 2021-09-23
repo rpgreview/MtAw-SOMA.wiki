@@ -135,6 +135,7 @@ The following mechanics apply:
 * All Medical Care rolls now have a target number of 10 regardless of patient Size + Stamina.
 * Recovery adds dice to Medical Care rolls. (They can't be applied without someone, maybe yourself, doing medical care at the same time.)
 * Instead of automatically recovering one point every 15mins/2days/1wk, use those time periods for performing a reflexive Recovery roll where each success heals that many points.
+* When bleeding out (i.e. Health track filled with Lethal damage), three or more successes on a Recovery roll will prevent one of the points of increasing Aggravated Damage.
 
 
 New Merits
