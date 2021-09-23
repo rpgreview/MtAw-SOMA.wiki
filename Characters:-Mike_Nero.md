@@ -17,8 +17,8 @@ Obsessions:
 * Secret History of the USA
 
 Unspent XP:
-* Normal XP: 1
-* Arcane XP: 4
+* Normal XP: 0
+* Arcane XP: 0
 
 
 Attributes
@@ -31,7 +31,7 @@ Attributes
 | Resolve      ●●○○○ | Stamina      ●●●○○ | Composure    ●●●●● |
 +--------------------+--------------------+--------------------+
 
-Gnosis:        2 ●●○○○○○○○○
+Gnosis:        3 ●●●○○○○○○○
 Health:        8 ●●●●●●●●○○
 Willpower:     7 ●●●●●●●○○○
 Wisdom:        7 ●●●●●●●○○○ (Understanding)
