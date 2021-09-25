@@ -9,9 +9,9 @@ Michael Nero (Shadow Name: Marcus Aurelius)
 * Order:   Mysterium
 
 Aspirations:
-- Save a life
-- Find a magic book or teacher
-- Build a golem
+* Save a life
+* Find a magic book or teacher
+* Build a golem
 
 Obsessions:
 * Secret History of the USA

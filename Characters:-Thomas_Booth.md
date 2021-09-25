@@ -10,9 +10,9 @@ Thomas Booth (Shadow Name: Moripilude)
 * Nimbus:  Rural dawn, cold dewy air with a hint of apple blossoms, oats and wood fires
 
 Aspirations:
-- Acquire an impressive item to hang in apartment.
-- Meet someone with connection to Salem witch trials, preferably someone who was actually there ;)
-- Acquire a demesne.
+* Acquire an impressive item to hang in apartment.
+* Meet someone with connection to Salem witch trials, preferably someone who was actually there ;)
+* Acquire a demesne.
 
 Obsessions:
 * 17th century New England witch trials

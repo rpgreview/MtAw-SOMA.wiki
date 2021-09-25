@@ -10,9 +10,9 @@ Rachel O'Hara (Shadow Name: Sphinx)
 * Nimbus:  Hot glowing
 
 Aspirations:
-- Arrest someone
-- Show leadership in a challenging situation
-- Cast a spell using Forces
+* Arrest someone
+* Show leadership in a challenging situation
+* Cast a spell using Forces
 
 Obsessions:
 * Collapse of the USSR
