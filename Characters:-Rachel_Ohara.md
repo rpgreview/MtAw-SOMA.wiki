@@ -18,7 +18,7 @@ Obsessions:
 * Collapse of the USSR
 
 Unspent XP:
-* Normal XP: 1
+* Normal XP: 2
 * Arcane XP: 2
 
 

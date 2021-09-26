@@ -18,7 +18,7 @@ Obsessions:
 * 17th century New England witch trials
 
 Unspent XP:
-* Normal XP: 1
+* Normal XP: 2
 * Arcane XP: 3
 
 
