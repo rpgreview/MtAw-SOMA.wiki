@@ -100,12 +100,12 @@ Rotes
 -----
 
 ```
-+---------+-------------+---------+---------------+
-| Arcanum | Spell       | Creator | Rote Skill    |
-+---------+-------------+---------+---------------+
-| Fate ●  | Serendipity | Unknown | Survival      |
-| Time ●  | Divination  | Unknown | Investigation |
-+---------+-------------+---------+---------------+
++---------+-------------+---------------+
+| Arcanum | Spell       | Rote Skill    |
++---------+-------------+---------------+
+| Fate ●  | Serendipity | Survival      |
+| Time ●  | Divination  | Investigation |
++---------+-------------+---------------+
 ```
 
 

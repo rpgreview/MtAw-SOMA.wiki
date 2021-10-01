@@ -102,15 +102,15 @@ Rotes
 -----
 
 ```
-+----------+-----------------------+---------+------------+
-| Arcanum  | Spell                 | Creator | Rote Skill |
-+----------+-----------------------+---------+------------+
-| Fate ●   | Quantum Flux          | Unknown | Occult     |
-| Life ●   | Analyse Life          | Unknown | Survival   |
-| Spirit ● | Exorcist's Eye        | Unknown | Survival   |
-| Spirit ● | Gremlins              | Unknown | Subterfuge |
-| Time ●   | Green Light/Red Light | Unknown | Subterfuge |
-+----------+-----------------------+---------+------------+
++----------+-----------------------+------------+
+| Arcanum  | Spell                 | Rote Skill |
++----------+-----------------------+------------+
+| Fate ●   | Quantum Flux          | Occult     |
+| Life ●   | Analyse Life          | Survival   |
+| Spirit ● | Exorcist's Eye        | Survival   |
+| Spirit ● | Gremlins              | Subterfuge |
+| Time ●   | Green Light/Red Light | Subterfuge |
++----------+-----------------------+------------+
 ```
 
 

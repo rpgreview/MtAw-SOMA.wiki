@@ -101,12 +101,12 @@ Rotes
 -----
 
 ```
-+----------+---------------------+---------+---------------+
-| Arcanum  | Spell               | Creator | Rote Skill    |
-+----------+---------------------+---------+---------------+
-| Death ●  | Speak with the Dead | Unknown | Investigation |
-| Matter ● | Craftsman's Eye     | Unknown | Investigation |
-+----------+---------------------+---------+---------------+
++----------+---------------------+---------------+
+| Arcanum  | Spell               | Rote Skill    |
++----------+---------------------+---------------+
+| Death ●  | Speak with the Dead | Investigation |
+| Matter ● | Craftsman's Eye     | Investigation |
++----------+---------------------+---------------+
 ```
 
 

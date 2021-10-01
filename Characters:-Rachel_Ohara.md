@@ -98,12 +98,12 @@ Rotes
 -----
 
 ```
-+----------+-----------------+---------+---------------+
-| Arcanum  | Spell           | Creator | Rote Skill    |
-+----------+-----------------+---------+---------------+
-| Forces ● | Nightvision     | Unknown | Investigation |
-| Prime ●  | Supernal Vision | Unknown | Occult        |
-+----------+-----------------+---------+---------------+
++----------+-----------------+---------------+
+| Arcanum  | Spell           | Rote Skill    |
++----------+-----------------+---------------+
+| Forces ● | Nightvision     | Investigation |
+| Prime ●  | Supernal Vision | Occult        |
++----------+-----------------+---------------+
 ```
 
 
