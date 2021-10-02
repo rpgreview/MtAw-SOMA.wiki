@@ -30,7 +30,9 @@ Attributes
 | Wits         ●●●○○ | Dexterity    ●●○○○ | Manipulation ●○○○○ |
 | Resolve      ●●○○○ | Stamina      ●●●○○ | Composure    ●●●●● |
 +--------------------+--------------------+--------------------+
+```
 
+```
 Gnosis:        3 ●●●○○○○○○○
 Health:        8 ●●●●●●●●○○
 Willpower:     7 ●●●●●●●○○○
@@ -42,6 +44,22 @@ Defense:       3 ●●●○○○○○○○
 Initiative:    7 ●●●●●●●○○○
 Perception:    8 ●●●●●●●●○○
 Recovery:      5 ●●●●●○○○○○
+```
+
+### Astral
+
+```
+Power:         3 ●●●○○
+Finesse:       3 ●●●○○
+Resistance:    5 ●●●●●
+Health:       10 ●●●●●●●●●●
+```
+
+### Duel Arcane
+
+```
+Initiative:    8 ●●●●●●●●○○
+Doors:         7 ●●●●●●●○○○
 ```
 
 
