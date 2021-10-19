@@ -241,6 +241,8 @@ Furthermore:
 Getting Up To Speed
 ----
 
+### Cheaper initial Arcana
+
 We started with Chronicles of Darkness characters, but Mage characters usually start with six Arcana dots.
 Let's make the initial hurdle a little easier.
 While your total Arcana dots is less than six:
@@ -249,6 +251,17 @@ While your total Arcana dots is less than six:
 * You may purchase Common Arcana dots for only 2XP.
 
 (Inferior Arcana still cost the usual amount of 4XP.)
+
+### Multiple "Maximum" Arcana
+
+Depending on your Gnosis, your Highest Arcana Max and Other Arcana Max can be different to each other.
+In this case, you can only have one Arcanum on the maximum; all other Arcana must be less.
+
+We permit having **all** your *Ruling* Arcana at the "Highest Arcana Max".
+All non-Ruling Arcana must adhere to the Other Arcana Max.
+
+Eg, a Mage with Gnosis 3 and a Legacy which provides a third Ruling Arcanum could potentially have all three Ruling Arcana raised to four dots.
+However, this Mage may raise no Common or Inferior Arcana past three dots.
 
 
 Hubris Survivalism
