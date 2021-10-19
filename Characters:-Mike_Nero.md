@@ -65,9 +65,10 @@ Doors:         7 ●●●●●●●○○○
 ```
 
 
-Skills
-------
+Mundane Resources
+-----------------
 
+### Skills
 ```
 Academics              ●●○○○      Athletics ●○○○○      Animal Ken        ○○○○○
 Computer               ○○○○○      Brawl     ●○○○○      Empathy (Calming) ●●○○○
@@ -81,10 +82,7 @@ Science (Chemistry)    ●●●○○      Weaponry  ○○○○○      Subte
 + Professional Training Asset Skills
 ```
 
-
-Merits
-------
-
+### Merits
 ```
 Status (Paramedic)                        ●○○○○
 Tolerance for Biology                     ●○○○○
@@ -99,10 +97,37 @@ Order Status (Mysterium)                  ●●○○○
 Safe Place (Hill Manor Penthouse)         ●●●○○
 ```
 
+### Gear
+```
+Equipment         Durability   Structure         Size       Cost
+First Aid Kit +1           1           3            2          2
+Crime Scene Kit            2           2            3          2
+Scuba Gear                 2           3            3          2
+Submersible Drone          2           3            2          3
+```
 
-Arcana
-------
+```
+Weapon/Attack      Dmg    Short Medium   Long   Clip   Init    Str   Size
+Runed Dagger         0        0      0      0      0     -1      1      1
+```
 
+
+Magic
+-----
+
+### Gnosis Summary
+* Ritual Interval: 1 Hour
+* Trait Max: 5
+* Yantras: 3
+* Paradox: 2
+* Combined Spells: 2
+* Obsessions: 2
+* Total Mana Capacity: 12
+* Mana Per Turn: 3
+* Ruling Arcana Max: 4
+* Other Arcana Max: 3
+
+### Arcana
 ```
 Death   ●●○○○ (Ruling)
 Fate    ○○○○○
@@ -116,10 +141,7 @@ Spirit  ○○○○○ (Inferior)
 Time    ○○○○○
 ```
 
-
-Rotes
------
-
+### Rotes
 ```
 +----------+---------------------+---------------+
 | Arcanum  | Spell               | Rote Skill    |
@@ -129,31 +151,11 @@ Rotes
 +----------+---------------------+---------------+
 ```
 
-
-Praxes
-------
-
+### Praxes
 ```
 Detect Substance
 Remote Control
 Alchemist's Touch
-```
-
-
-Gear
-----
-
-```
-Equipment         Durability   Structure         Size       Cost
-First Aid Kit +1           1           3            2          2
-Crime Scene Kit            2           2            3          2
-Scuba Gear                 2           3            3          2
-Submersible Drone          2           3            2          3
-```
-
-```
-Weapon/Attack      Dmg    Short Medium   Long   Clip   Init    Str   Size
-Runed Dagger         0        0      0      0      0     -1      1      1
 ```
 
 

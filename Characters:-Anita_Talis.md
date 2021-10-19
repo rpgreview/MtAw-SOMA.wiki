@@ -64,9 +64,10 @@ Doors:         6 ●●●●●●○○○○
 ```
 
 
-Skills
-------
+Mundane Resources
+-----------------
 
+### Skills
 ```
 Academics (Law)               ●○○○○      Athletics             ●○○○○      Animal Ken                ●○○○○
 Computer                      ○○○○○      Brawl                 ○○○○○      Empathy                   ●○○○○
@@ -81,10 +82,7 @@ Science                       ○○○○○      Weaponry              ○○�
 * Order Rote Skills
 ```
 
-
-Merits
-------
-
+### Merits
 ```
 Holistic Awareness                 ●○○○○
 Multilingual (Hindi, Arabic)       ●○○○○
@@ -98,10 +96,36 @@ Anonymity                          ●○○○○
 Enhanced Item                      ●●●○○
 ```
 
+### Gear
+```
+Equipment              Durability   Structure         Size       Cost
+Guitar                          2           3            3          2
+Cloak of Invisibility           1           3            2          4
+Monocle of Nightvision          1           1            1          3
+```
 
-Arcana
-------
+```
+Weapon/Attack      Dmg    Short Medium   Long   Clip   Init    Str   Size
+(None)
+```
 
+
+Magic
+-----
+
+### Gnosis Summary
+* Ritual Interval: 3 Hours
+* Trait Max: 5
+* Yantras: 2
+* Paradox: 1
+* Combined Spells: 1
+* Obsessions: 1
+* Total Mana Capacity: 10
+* Mana Per Turn: 1
+* Ruling Arcana Max: 3
+* Other Arcana Max: 2
+
+### Arcana
 ```
 Death   ○○○○○
 Fate    ●○○○○
@@ -115,10 +139,7 @@ Spirit  ●●○○○ (Ruling)
 Time    ●○○○○
 ```
 
-
-Rotes
------
-
+### Rotes
 ```
 +----------+-----------------------+------------+
 | Arcanum  | Spell                 | Rote Skill |
@@ -131,35 +152,13 @@ Rotes
 +----------+-----------------------+------------+
 ```
 
-
-Praxes
-------
-
+### Praxes
 ```
 Speak With Beasts
 ```
 
-
-Nimbus
-------
-
+### Nimbus
 Petrichor
-
-
-Gear
-----
-
-```
-Equipment              Durability   Structure         Size       Cost
-Guitar                          2           3            3          2
-Cloak of Invisibility           1           3            2          4
-Monocle of Nightvision          1           1            1          3
-```
-
-```
-Weapon/Attack      Dmg    Short Medium   Long   Clip   Init    Str   Size
-(None)
-```
 
 
 Notes

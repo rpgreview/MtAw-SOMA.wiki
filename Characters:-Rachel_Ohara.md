@@ -64,9 +64,10 @@ Doors:         5 ●●●●●○○○○○
 ```
 
 
-Skills
-------
+Mundane Resources
+-----------------
 
+### Skills
 ```
 Academics (Law)              ●○○○○      Athletics        ●●●○○      Animal Ken   ○○○○○
 Computer                     ●○○○○      Brawl            ●●○○○      Empathy      ●○○○○
@@ -80,10 +81,7 @@ Science                      ○○○○○      Weaponry (Clubs) ●○○○�
 + Professional Training Asset Skills
 ```
 
-
-Merits
-------
-
+### Merits
 ```
 Prof Training (Police)       ●●○○○
 Status (Police)              ●●●○○
@@ -95,10 +93,34 @@ Order Status (Silver Ladder) ●○○○○
 Enhanced Item                ●●●○○
 ```
 
+### Gear
+```
+Equipment            Durability   Structure         Size       Cost
+Amulet of Initiative          4           4            1          5
+```
 
-Arcana
-------
+```
+Weapon/Attack      Dmg    Short Medium   Long   Clip   Init    Str   Size
+Glock 9mm            1       20     40     80     17      0      2      1
+```
 
+
+Magic
+-----
+
+### Gnosis Summary
+* Ritual Interval: 3 Hours
+* Trait Max: 5
+* Yantras: 2
+* Paradox: 1
+* Combined Spells: 1
+* Obsessions: 1
+* Total Mana Capacity: 11
+* Mana Per Turn: 2
+* Ruling Arcana Max: 3
+* Other Arcana Max: 3
+
+### Arcana
 ```
 Death   ○○○○○ (Inferior)
 Fate    ○○○○○
@@ -112,10 +134,7 @@ Spirit  ○○○○○
 Time    ○○○○○
 ```
 
-
-Rotes
------
-
+### Rotes
 ```
 +----------+-----------------+---------------+
 | Arcanum  | Spell           | Rote Skill    |
@@ -125,34 +144,14 @@ Rotes
 +----------+-----------------+---------------+
 ```
 
-
-Praxes
-------
-
+### Praxes
 ```
 Control Electricity
 Control Fire
 ```
 
-
-Nimbus
-------
-
+### Nimbus
 Hot glowing
-
-
-Gear
-----
-
-```
-Equipment            Durability   Structure         Size       Cost
-Amulet of Initiative          4           4            1          5
-```
-
-```
-Weapon/Attack      Dmg    Short Medium   Long   Clip   Init    Str   Size
-Glock 9mm            1       20     40     80     17      0      2      1
-```
 
 
 Notes

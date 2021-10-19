@@ -64,9 +64,10 @@ Doors:         4 ●●●●○○○○○○
 ```
 
 
-Skills
-------
+Mundane Resources
+-----------------
 
+### Skills
 ```
 Academics              ○○○○○      Athletics (Escape)    ●●○○○      Animal Ken   ○○○○○
 Computer               ●○○○○      Brawl                 ●●○○○      Empathy      ○○○○○
@@ -78,10 +79,7 @@ Politics               ○○○○○      Survival              ●○○○�
 Science                ●○○○○      Weaponry              ●●○○○      Subterfuge   ●●○○○
 ```
 
-
-Merits
-------
-
+### Merits
 ```
 Language (English)                           ●○○○○
 Resources                                    ●●○○○
@@ -95,10 +93,37 @@ Grimoire (Mental Shield, Isolation)          ●○○○○
 Daimonomikon (Brotherhood of the Demon Wind) ●●●○○
 ```
 
+### Gear
+```
+Equipment            Durability   Structure         Size       Cost
+1yr membership, MoRI          1           1            1          2
+```
 
-Arcana
-------
+```
+Weapon/Attack      Dmg    Short Medium   Long   Clip   Init    Str   Size
+.38 Special          1       20     40     80      6      0      2      1
+Runed Dagger         0        0      0      0      0     -1      1      1
+Runed Magnum         2       35     70    140      6     -1      3      1
+Siderite Longsword   4        0      0      0      0     -2      3      3
+```
 
+
+Magic
+-----
+
+### Gnosis Summary
+* Ritual Interval: 3 Hours
+* Trait Max: 5
+* Yantras: 2
+* Paradox: 1
+* Combined Spells: 1
+* Obsessions: 1
+* Total Mana Capacity: 10
+* Mana Per Turn: 1
+* Ruling Arcana Max: 3
+* Other Arcana Max: 2
+
+### Arcana
 ```
 Death   ○○○○○
 Fate    ○○○○○ (Inferior)
@@ -112,10 +137,7 @@ Spirit  ○○○○○
 Time    ○○○○○
 ```
 
-
-Rotes
------
-
+### Rotes
 ```
 +---------+----------------------------+------------+
 | Arcanum | Spell                      | Rote Skill |
@@ -125,36 +147,13 @@ Rotes
 +---------+----------------------------+------------+
 ```
 
-
-Praxes
-------
-
+### Praxes
 ```
 Break Boundary
 ```
 
-
-Nimbus
-------
-
+### Nimbus
 Temporal distortion; deja vu.
-
-
-Gear
-----
-
-```
-Equipment            Durability   Structure         Size       Cost
-1yr membership, MoRI          1           1            1          2
-```
-
-```
-Weapon/Attack      Dmg    Short Medium   Long   Clip   Init    Str   Size
-.38 Special          1       20     40     80      6      0      2      1
-Runed Dagger         0        0      0      0      0     -1      1      1
-Runed Magnum         2       35     70    140      6     -1      3      1
-Siderite Longsword   4        0      0      0      0     -2      3      3
-```
 
 
 Notes

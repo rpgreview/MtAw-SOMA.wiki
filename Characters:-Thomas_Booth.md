@@ -64,9 +64,10 @@ Doors:         5 ●●●●●○○○○○
 ```
 
 
-Skills
-------
+Mundane Resources
+-----------------
 
+### Skills
 ```
 + Academics (Literature) ●●●●○      Athletics (Running) ●●●○○      Animal Ken         ○○○○○
 Computer                 ●●○○○      Brawl               ●○○○○      Empathy            ●○○○○
@@ -80,10 +81,7 @@ Politics                 ○○○○○      Survival            ●○○○�
 + Professional Training Asset Skills
 ```
 
-
-Merits
-------
-
+### Merits
 ```
 Martial Arts                             ●●●●○
 Prof Training (Librarian)                ●●○○○
@@ -96,10 +94,34 @@ Order Status (Mysterium)                 ●●○○○
 Familiar (TBD)                           ●●○○○
 ```
 
+### Gear
+```
+Equipment Durability   Structure         Size       Cost
+(None)
+```
 
-Arcana
-------
+```
+Weapon/Attack      Dmg    Short Medium   Long   Clip   Init    Str   Size
+(None)
+```
 
+
+Magic
+-----
+
+### Gnosis Summary
+* Ritual Interval: 3 Hours
+* Trait Max: 5
+* Yantras: 2
+* Paradox: 1
+* Combined Spells: 1
+* Obsessions: 1
+* Total Mana Capacity: 11
+* Mana Per Turn: 2
+* Ruling Arcana Max: 3
+* Other Arcana Max: 3
+
+### Arcana
 ```
 Death   ○○○○○
 Fate    ●●○○○ (Ruling)
@@ -113,10 +135,7 @@ Spirit  ○○○○○
 Time    ●●●○○ (Ruling)
 ```
 
-
-Rotes
------
-
+### Rotes
 ```
 +---------+-------------+---------------+
 | Arcanum | Spell       | Rote Skill    |
@@ -126,34 +145,14 @@ Rotes
 +---------+-------------+---------------+
 ```
 
-
-Praxes
-------
-
+### Praxes
 ```
 Perfect Timing
 Postcognition
 ```
 
-
-Nimbus
-------
-
+### Nimbus
 Rural dawn, cold dewy air with a hint of apple blossoms, oats and wood fires
-
-
-Gear
-----
-
-```
-Equipment Durability   Structure         Size       Cost
-(None)
-```
-
-```
-Weapon/Attack      Dmg    Short Medium   Long   Clip   Init    Str   Size
-(None)
-```
 
 
 Notes
