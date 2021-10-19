@@ -19,7 +19,7 @@ Obsessions:
 
 Unspent XP:
 * Normal XP: 2
-* Arcane XP: 2
+* Arcane XP: 3
 
 
 Attributes
@@ -86,8 +86,9 @@ Merits
 
 ```
 Prof Training (Police)       ●●○○○
-Status (Police)              ●●○○○
+Status (Police)              ●●●○○
 Police Tactics               ●●●○○
+Resources                    ●○○○○
 Contacts (Lawyers, Gangs)    ●●○○○
 Serpentine                   ●●○○○
 Order Status (Silver Ladder) ●○○○○
@@ -151,7 +152,6 @@ Amulet of Initiative          4           4            1          5
 ```
 Weapon/Attack      Dmg    Short Medium   Long   Clip   Init    Str   Size
 Glock 9mm            1       20     40     80     17      0      2      1
-Runed Dagger         0        0      0      0      0     -1      1      1
 ```
 
 

@@ -17,7 +17,7 @@ Obsessions:
 * Secret History of the USA
 
 Unspent XP:
-* Normal XP: 0
+* Normal XP: 1
 * Arcane XP: 0
 
 
@@ -134,6 +134,7 @@ Praxes
 ```
 Detect Substance
 Remote Control
+Alchemist's Touch
 ```
 
 
