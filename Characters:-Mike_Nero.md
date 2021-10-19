@@ -15,6 +15,7 @@ Aspirations:
 
 Obsessions:
 * Secret History of the USA
+
 **Warning:** Gnosis 3 specifies 2 Obsessions, but you have 1
 
 Unspent XP:
