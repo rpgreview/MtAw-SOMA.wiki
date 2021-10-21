@@ -138,7 +138,7 @@ The following mechanics apply:
 * When bleeding out (i.e. Health track filled with Lethal damage), three or more successes on a Recovery roll will prevent one of the points of increasing Aggravated Damage.
 
 
-New Merits
+New and Altered Merits
 ----
 
 ### Serpentine (● to ●●●●●; Style)
@@ -155,6 +155,61 @@ With this merit, you're trained in avoiding gunfire.
 * Snake Bite (●●●): While using Rabbit against an opponent, you can also return fire against that opponent with a -1 penalty.
 * Gun Kata (●●●●): Spend a point of Willpower. You can use your full Defense even against all sources of gunfire, with no penalty to your own attack. (Supersedes lower ranks.)
 * Bullet Time (●●●●●): Spend a point of Willpower. You can use full Dodge regardless of whether or not any given opponent is using a firearm. (Supersedes lower ranks.)
+
+
+### Familiar (● to ●●●●●)
+
+The default rules for the Familiar Merit say to build the Familiar using the rules for Ephemeral Entities.
+However, the rules for Ephemeral Entities are pretty incoherent, and it's particularly hard to make out how they apply to Familiars.
+We completely revamp Familiar to be kind of a hybrid between Retainer and Mentor.
+
+You have formed a pact with a supernatural entity which follows you around and provides various types of aid, in return for Mana and furthering the entity's agenda.
+Without effort, you can telepathically communicate with your Familiar at any range.
+If you successfully Meditate, you can spend a point of Mana to telepathically share your Familiar's senses.
+
+The Familiar may take control of simple animals such as cats, rats or owls.
+If the animal is unwilling, it may be required for the Familiar to achieve five successes on an extended Power + Finesse roll, resisted depending on the sophistication of the animal.
+Only one animal at a time may be "possessed" in this way.
+
+Your Familiar has a base one dot in each of Power, Finesse and Resilience, or whatever is appropriate for the animal form.
+Each dot in the Merit provides an extra dot to be allocated to one of these traits.
+(So if a 1-dot Familiar possesses a cat which has Power/Finesse/Resilience of 1/3/1, the combined traits could be either 2/3/1, 1/4/1 or 1/3/2.)
+
+Your Familiar has a number of Skill dots equal to its Merit dots.
+If your Familiar's skill is higher than yours, you gain a beat every time you increase that skill, representing the Familiar's tutelage.
+Each session, you can ask your Familiar to use one of their skills.
+Each additional request beyond the first costs one Mana.
+
+Instead of Skills, the Familiar may instead have Numina, on a one-for-one basis.
+Use of the Numen requires spending Mana equal to the usual Essence cost.
+For example, a Familiar ●●●● themed as a robber-fairy could have Larceny 2, Innocuous, and Essence Thief; and activating Essence Thief to drain a ghost would require spending a point of Mana.
+
+Even without an animal host, the Familiar can perform basic interactions with the environment, such as moving light objects, opening doors, and performing minor illusions appropriate to its nature.
+For example, our robber-fairy could cause sparkling lights or tinkling laughter at will.
+A Familiar will also automatically give you a heads up when it notices something interesting or dangerous.
+
+In return for Mana, the preceding effects can be amplified.
+For example, a Familiar can't usually open a locked door, but if they have the Larceny skill and are fed a point of Mana, they could make the attempt.
+This is true even if they are not in an animal form appropriate to lockpicking, or if no lockpicks are available: it would appear to be a telekinetic ability.
+
+Each additional two points of Mana beyond the first provides the equivalent of an equipment bonus to these abilities.
+So, by spending five Mana, our robber-fairy would not only be able to attempt opening the lock, but would also have the equivalent of a Lockpicking Kit.
+Likewise, a Familiar can't usually attack, but they could launch a ranged attack similar to the Blast Numen, so long as you provide 2 Mana per point of "weapon" bonus.
+
+If fed a point of Mana and told to "watch", a Familiar gets 9-Again on their Perception checks, or 8-Again for two Mana.
+While engaged in Watching, they can't do anything else except move.
+
+Similarly to Bans in the default rules, each Familiar has an agenda, such as "cultivate mushroom rings".
+Furthering your Familiar's agenda provides either a Beat or a favour.
+
+In return for a favour, the Familiar will perform more subtle but far-reaching effects than its usual localized powers.
+This has the effect of temporarily granting another Merit, like Resources or Contacts, at half the Familiar's Merit dots (round up).
+Instead of a favour, payment may be made by spending Mana equal to the Familiar's dots.
+
+Choose a Path for your Familiar.
+Your Familiar reduces your cost of increasing the Path's Arcana by 1XP.
+If the Path isn't the same as yours, the Familiar allows you to use this Path's Tools as a Yantra, in addition to your native Path Tools.
+If the Familiar does have the same Path as you, it instead provides 9-Again on any spell cast using a Path Tool Yantra (similar to "As Above, So Below" on p166.)
 
 
 Order Status
