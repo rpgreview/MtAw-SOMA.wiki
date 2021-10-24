@@ -154,6 +154,15 @@ Postcognition
 ### Nimbus
 Rural dawn, cold dewy air with a hint of apple blossoms, oats and wood fires
 
+### Familiars
+
+* Name: Amanda
+* Path: Moros
+* Traits: 1/4/3
+* Abilities: Innocuous, Animal Ken 2
+* Agenda: Free all who are caged.
+* Notes: Amanda is a ghost who was originally the young daughter of a witch. While on the run from witch hunters, she found her way into a magical facility called the Phylacterion. While exploring the Phylacterion, she befriended and uncaged a powerful demon called Glasya-Labolas. They wandered around the facility together for a while, trying to find a way out. Glasya-Labolas fell into a trap intended for escapees, and Amanda was stuck in the trap with him. Without access to food or water, she soon died. Centuries later, Thomas found her ghost and helped retrieve her corpse, hoping to give it a proper burial. She agreed to become his friend and familiar, and invested herself into the body of a red squirrel (base traits: 1/3/1).
+
 
 Notes
 -----
