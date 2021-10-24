@@ -18,8 +18,8 @@ Obsessions:
 * The fabled grimoire of Prince Alexander Mirza of Georgia
 
 Unspent XP:
-* Normal XP: 2
-* Arcane XP: 8
+* Normal XP: 3
+* Arcane XP: 9
 
 
 Attributes

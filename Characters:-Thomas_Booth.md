@@ -18,8 +18,8 @@ Obsessions:
 * 17th century New England witch trials
 
 Unspent XP:
-* Normal XP: 2
-* Arcane XP: 4
+* Normal XP: 3
+* Arcane XP: 3
 
 
 Attributes
@@ -91,7 +91,7 @@ Trained Observer                         ●○○○○
 Fame                                     ●○○○○
 Inheritance (Descended from Salem Witch) ●●○○○
 Order Status (Mysterium)                 ●●○○○
-Familiar (TBD)                           ●●○○○
+Familiar                                 ●●●○○
 ```
 
 ### Gear
@@ -123,7 +123,7 @@ Magic
 
 ### Arcana
 ```
-Death   ○○○○○
+Death   ●○○○○
 Fate    ●●○○○ (Ruling)
 Forces  ○○○○○ (Inferior)
 Life    ○○○○○

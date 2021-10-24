@@ -15,12 +15,11 @@ Aspirations:
 
 Obsessions:
 * Secret History of the USA
-
-**Warning:** Gnosis 3 specifies 2 Obsessions, but you have 1
+* Restoring Life
 
 Unspent XP:
-* Normal XP: 1
-* Arcane XP: 0
+* Normal XP: 0
+* Arcane XP: 1
 
 
 Attributes
@@ -95,6 +94,7 @@ Grimoire (Quicken Corpse, Golem)          ●○○○○
 Grimoire (Forensic Gaze, Without A Trace) ●○○○○
 Order Status (Mysterium)                  ●●○○○
 Safe Place (Hill Manor Penthouse)         ●●●○○
+High Speech                               ●○○○○
 ```
 
 ### Gear
