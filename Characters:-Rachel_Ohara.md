@@ -18,8 +18,8 @@ Obsessions:
 * Collapse of the USSR
 
 Unspent XP:
-* Normal XP: 4
-* Arcane XP: 3
+* Normal XP: 0
+* Arcane XP: 1
 
 
 Attributes
@@ -71,14 +71,15 @@ Mundane Resources
 ```
 Academics (Law)              ●○○○○      Athletics        ●●●○○      Animal Ken   ○○○○○
 Computer                     ●○○○○      Brawl            ●●○○○      Empathy      ●○○○○
-Crafts                       ○○○○○      Drive            ●○○○○      Expression   ○○○○○
+Crafts                       ○○○○○      Drive            ●○○○○      * Expression ●○○○○
 Investigation (Crime Scenes) ●●●●○      + Firearms       ●●●●○      Intimidation ●●○○○
-Medicine                     ○○○○○      Larceny          ●○○○○      Persuasion   ○○○○○
+Medicine                     ○○○○○      Larceny          ●○○○○      * Persuasion ●○○○○
 Occult                       ○○○○○      Stealth          ○○○○○      Socialize    ○○○○○
 Politics                     ●○○○○      Survival         ○○○○○      + Streetwise ●○○○○
-Science                      ○○○○○      Weaponry (Clubs) ●○○○○      Subterfuge   ●○○○○
+Science                      ○○○○○      Weaponry (Clubs) ●○○○○      * Subterfuge ●○○○○
 
 + Professional Training Asset Skills
+* Order Rote Skills
 ```
 
 ### Merits
