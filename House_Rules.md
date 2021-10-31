@@ -7,20 +7,19 @@ Experience: Communal yet Individual; Stable yet Flexible
 ### Experience belongs to the player
 
 If your character is removed from play due to death or madness, your new character will receive the same amount of experience as the old one.
-Any outstanding beats which haven't been converted to XP yet are still lost.
 
 When creating a new character, you can spend 12XP to begin as a Mage, using the *Mage: The Awakening* (Second Edition) rules.
-If you prefer more flexibility, you can keep those 12XP and start as an Awakened *Chronicles of Darkness* character, which provides:
+If you prefer more flexibility, you can keep those 12XP and start as a newly-Awakened *Chronicles of Darkness* character.
+To build such a character, start with the default CofD Mortal rules, then add the following:
 
 * Gnosis 1
 * One dot in each ruling Arcanum, plus another Ruling dot per Inferior Arcanum (see [Path Symmetry](#path-symmetry)).
-* Up to two dots in Order Status, dependent on swearing an oath and demonstrating proficiency in the Order's Rote Skills (see [Order Status](#order-status)).
-* Until you reach a total of six Arcana dots, you may buy additional Ruling Arcana for 1XP per dot, and additional Common Arcana for 2XP per dot.
+* Until you reach a total of six Arcana dots, you may buy additional Ruling Arcana for 1XP per dot, and additional Common Arcana for 2XP per dot (see [Getting Up To Speed](#getting-up-to-speed)).
 
 ### Reliable XP increases
 
 * All players will receive one XP per gaming session they attend.
-* Players with Awakened characters may choose to receive an Arcane XP instead.
+* Whether this is allocated to Mundane or Arcane XP will usually be decided based on trying to keep these balanced for each player.
 
 ### Bonus XP increases
 
@@ -28,13 +27,6 @@ In addition to the reliable per-session increase in XP:
 
 * Players will continue to receive additional Beats in the usual ways.
 * The ST may also award bonus Beats based on considerations such as showing leadership or cleverness, good roleplay or doing something funny, and overcoming story challenges.
-
-### Arcane XP for Arcane Merits
-
-You can use Arcane XP to buy Arcane Merits (p100 MtAw 2e).
-However, liquidating such dots with Sanctity of Merits only returns Arcane XP.
-
-Furthermore, Rotes may be purchased with any combination of Arcane XP and Mundane XP.
 
 ### Skill Down-Payments
 
@@ -64,7 +56,7 @@ However, all such efforts may only be made using resources discovered during Tra
 Likewise, Magic is permitted, but it cannot be pre-prepared, and you can't carry your magical tools into Transmogrification.
 Any beneficial magical effects on the character must be cancelled or suppressed prior to embarking.
 
-Furthermore, Transmogrification is an Act of Hubris.
+Furthermore, Transmogrification requires an Act of Hubris check.
 When people change, it affects the people around them, often leading to hurt feelings and re-evaluated trust.
 And to even make the attempt in the first place shows that you were unable to accept yourself as you were.
 
@@ -76,16 +68,19 @@ And to even make the attempt in the first place shows that you were unable to ac
 **Adversity:**
 
 The environment attacks you with a dice pool of 5, dealing Lethal damage.
-The attack cannot be resisted with Defense or Dodge.
+The attack cannot be resisted with Defense, Dodge or magic.
 Your only protection is to make skill rolls such as Streetwise or Survival, according to the environment and source of danger.
 
 * Each success on your skill roll protects against one point of damage.
-* Each Critical Fail converts any environmental damage to Aggravated for that day.
+* Each Dramatic Failure converts any environmental damage to Aggravated for that day.
 
 **Metamorphosis:**
 
 Roll Gnosis.
-Successes can be spent in the following ways:
+Successes can be accumulated over multiple days.
+At any time, you can spend successes to buy modifications to your character; more dramatic modifications are unlocked by spending more successes.
+
+Any single success can purchase the following:
 
 * Reset your most recent XP expenditure (cumulative with more successes over the full duration of the Transmogrification attempt).
 * Change one Virtue, Vice, Aspiration, or Obsession.
@@ -93,32 +88,34 @@ Successes can be spent in the following ways:
 * Liquidate one Merit for its XP, no matter how long ago you bought it. (Can't be used on Merits which weren't bought with XP.)
 * Convert one Arcane XP to one Mundane XP, or vice-versa.
 
-Any XP reset or liquidated from these abilities is returned as the same type it was spent as.
+By spending two successes at once, you gain access to these more substantial Transmogrification effects:
 
-By spending a number of successes equal to your current Wisdom, you can gain a point of Wisdom.
-
-By spending two successes at once, you gain access to more substantial Transmogrification effects:
-
-* Swap one Rote for another.
-* Swap one Praxis for another.
+* Forget a known Rote and acquire another Rote which was previously unknown.
+* Forget a known Praxis and acquire another Praxis which was previously unknown.
 * Move one Skill dot to any other Skill.
 
-By spending five successes at once, you gain access to even more substantial Transmogrification effects:
+By spending five successes at once, you gain access to even more significant Transmogrification effects:
 
 * Move one Attribute dot either vertically or horizontally (eg between any Mental Attribute and any other Mental Attribute, or between any Resistance Attribute and any other Resistance Attribute.)
-* Liquidate one Attribute dot which was not purchased with XP, to gain 3XP.
-* Liquidate one Skill dot which was not purchased with XP, to gain 1XP.
+* Liquidate one permanent Attribute dot which was not purchased with XP, to gain 3 Mundane XP.
+* Liquidate one permanent Skill dot which was not purchased with XP, to gain 1 Mundane XP.
 * Purchase a Merit which can only be purchased at character creation, such as Giant or Small Framed. (This still requires spending XP. Transmogrification only unlocks the potential.)
 
-No attribute can be taken below one dot using these effects.
-Any XP yielded this way do *not* become a permanent part of the player's pool: they are tied to the character.
+Furthermore, by spending a number of successes equal to your current Wisdom, you can gain a point of Wisdom.
+(See also the rules for [Hubris Survivalism](#hubris-survivalism).)
 
-Each Critical Fail imposes a negative persistent Condition on your character, such as Amnesia, Broken, or Madness.
+Caveats:
+
+* Any XP reset or liquidated is returned as the same type it was spent as, unless you explicitly spend an extra Success to convert it.
+* Or, if no XP was spent in the first place (eg you received it at character creation), any XP returned does *not* become a permanent asset of the player: these XP are instead tied to the character.
+* No Attribute can be taken below one dot using these effects.
+
+Each Dramatic Failure imposes a negative persistent Condition on your character, such as Amnesia, Broken, or Madness.
 
 ### Freebies are not sacred
 
 When Merit dots are granted as a quest reward, Sanctity of Merits does not apply to those dots.
-Sanctity of Merits only applies to dots purchased with XP.
+Sanctity of Merits only applies to dots acquired as part of character creation or later purchased with XP.
 
 
 Survivors gonna survive
@@ -134,7 +131,7 @@ The following mechanics apply:
 
 * All Medical Care rolls now have a target number of 10 regardless of patient Size + Stamina.
 * Recovery adds dice to Medical Care rolls. (They can't be applied without someone, maybe yourself, doing medical care at the same time.)
-* Instead of automatically recovering one point every 15mins/2days/1wk, use those time periods for performing a reflexive Recovery roll where each success heals that many points.
+* Instead of automatically recovering one point every 15mins/2days/1wk (according to Bashing/Lethal/Aggravated damage), instead use those time periods for performing reflexive Recovery rolls where each success heals that many points.
 * When bleeding out (i.e. Health track filled with Lethal damage), three or more successes on a Recovery roll will prevent one of the points of increasing Aggravated Damage.
 
 
@@ -207,7 +204,7 @@ This has the effect of temporarily granting another Merit, like Resources or Con
 Instead of a favour, payment may be made by spending Mana equal to the Familiar's dots.
 
 Choose a Path for your Familiar.
-Your Familiar reduces your cost of increasing the Path's Arcana by 1XP.
+Your Familiar reduces your cost of increasing the Path's Arcana by 1XP (to a minimum of 1XP, if you already have XP reductions for some other reason).
 If the Path isn't the same as yours, the Familiar allows you to use this Path's Tools as a Yantra, in addition to your native Path Tools.
 If the Familiar does have the same Path as you, it instead provides 9-Again on any spell cast using a Path Tool Yantra (similar to "As Above, So Below" on p166.)
 
@@ -237,7 +234,7 @@ Each of the following grant a point of Conditional Order Status:
 
 Caveats:
 
-* As these burdens do not inherently cost experience (and indeed might even result in increased experience), the Sanctity of Merits does not apply.
+* As these burdens do not inherently cost experience (and indeed might even result in increased experience), the Sanctity of Merits does not apply to Conditional Order Status.
 * Acts such as violating the Oath or stealing your Soul Stone back (for example) will cause loss of Order Status until the lapse is atoned for.
 * Particularly heinous violations of Order trust may result in punitive action, such as use of your Soul Stone to torment you.
 * Each level of Status with any other Order costs one Conditional Order Status dot. This works both ways on every Order pairwise, **squaring** all costs. Eg three Orders imposes a 9x cost, so can't really be accomplished with Conditional dots alone.
@@ -247,10 +244,19 @@ Whereas, higher dots require more substantial experience and ability.
 
 ### Order Rote Skill acquisition
 
-Provided you have at least one dot in Order Status, you can spend one Arcane XP per skill to be able to use it as an Order Rote Skill.
-I.e. acquiring all three Order Rote Skills requires 3 AXP.
+Recall that when using a Skill as a Mudra Yantra for a Rote, you can add your Skill dots to the casting roll.
+An *Order* Rote Skill is then similar to a Specialization, in that it not only lets you use your skill dots, but adds a further +1 to the roll.
 
-It isn't necessary to already know the skill.
+However, the rules as written do not explain how a neophyte actually acquires this +1 bonus.
+It seems unlikely that merely having a dot in Order Status is sufficient to gain Order Rote Skill training for that Order.
+For example, a side-effect would be that falling out with your Order would cause you to "forget" how to use your Order Rote Skills; whereas it seems reasonable that renegades would still retain their old Order's training.
+
+So, provided you have at least one dot in Order Status, you can spend one Arcane XP per skill to learn how to use it as an Order Rote Skill, gaining a +1 henceforth to all Rotes linked to that skill.
+Furthermore, by spending a little time with your Order, you can usually obtain some training which contributes one Arcane Beat towards each such expenditure.
+
+For example, acquiring all three Order Rote Skills usually requires 3 Arcane XP, but if you first spend a few hours with your Order to get their basic training, you would receive 3 Arcane Beats back as soon as you spend the XP.
+
+Note that it isn't necessary to already know the skill.
 You will just be using it untrained when trying to cast associated Rotes.
 (Yes, this stacks with the Skill Down Payments house rule.)
 
@@ -310,7 +316,7 @@ While your total Arcana dots is less than six:
 ### Multiple "Maximum" Arcana
 
 Depending on your Gnosis, your Highest Arcana Max and Other Arcana Max can be different to each other.
-In this case, you can only have one Arcanum on the maximum; all other Arcana must be less.
+In this case, you can only have one Arcanum at the maximum; all other Arcana must be less.
 
 We permit having **all** your *Ruling* Arcana at the "Highest Arcana Max".
 All non-Ruling Arcana must adhere to the Other Arcana Max.
@@ -341,17 +347,17 @@ On the other hand, for a character at risk of Madness, it now only takes 1XP to 
 
 Even amongst Sleepers, any elementary exposure to magical practice will come with instructions for the performance of "banishing rituals", such as the Lesser Banishing Ritual of the Pentagram [1], and the recommendation to perform such a ritual daily.
 
-When performed by Sleepers, these rituals merely provide a way to attract, screen or protect people who have potential; or a Sleeper may use them as a type of Meditation (CofD p75).
-Yet, the proliferation of mundane banishing rituals didn't appear out of nowhere: they do indicate steps which the Awakened take to fortify themselves against the dangers of Hubris and Paradox.
+Mages (especially Guardians of the Veil) may disseminate such rituals to Sleepers as a way to distract, attract, screen or protect people who have potential.
+Although different rituals might have subtly different intentions or effects, to most Sleepers a typical banishing ritual is simply equivalent to Meditation (CofD p75).
+Yet, the form of these rituals wasn't pulled from a hat: they do indicate practises which the Awakened use to fortify themselves against Hubris and Paradox.
 
-Similar to Meditation, a Mage may fortify themselves using a Banishing Ritual.
-A Banishing Ritual is an extended action with a pool of Presence + Occult + Gnosis, target successes 5 and an interval of 10 minutes.
-Yantras such as Tools and Concentration may be used, and a Sanctum offers the usual bonus to Gnosis.
+Mechanically, a Banishing Ritual is an extended action with a pool of Presence + Occult + Gnosis, target successes 10, and an interval of 5 minutes.
+Yantras such as Tools, Concentration, and Mantra may be used; and a Sanctum offers the usual bonus to Gnosis.
 
 Effective performance of a Banishing Ritual requires the ability to move freely and vocalize loudly.
-If you are in a cramped or cluttered space, or if you are unwilling or unable to attract attention with the sound of your voice, suffer -2 (cumulative) to the dice roll.
+If you are in a cramped or cluttered space, or if you are unwilling or unable to attract attention with the sound of your voice, suffer -2 (cumulative) to each dice roll.
 
-After a Banishing Ritual is complete, for the next 24 hours, the character may spend Willpower for Act of Hubris checks and to suppress any Paradox rolls.
+After a Banishing Ritual is complete, for the next 24 hours, the character may spend Willpower to aid Act of Hubris checks and to suppress any Paradox rolls.
 
 * For Act of Hubris checks, spending a Willpower point in this way adds +3 to the dice pool.
 * For Paradox rolls, spending Willpower subtracts 3 dice from the Paradox dice pool.
